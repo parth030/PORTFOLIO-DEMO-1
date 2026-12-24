@@ -1,14 +1,14 @@
 {
   "summary": {
     "invested": 5121741.68,
-    "current": 4676809.25,
-    "pnl": -444932.43,
-    "pnl_pct": -8.69,
-    "day_pnl": -6616.53,
+    "current": 4672512.33,
+    "pnl": -449229.35,
+    "pnl_pct": -8.77,
+    "day_pnl": -10913.45,
     "total_cost": 5121741.68,
     "pending": 0,
     "count": 46,
-    "updated": "24 Dec 2026, 03:11 PM IST"
+    "updated": "24 Dec 2026, 10:21 PM IST"
   },
   "holdings": [
     {
@@ -16,16 +16,10 @@
       "symbol": "CEINSYS.NS",
       "qty": 50,
       "avg": 1390.63,
-      "ltp": 538.95,
+      "ltp": 552.1,
       "prev_close": 536.75,
       "invested": 69531.5,
       "news": [
-        {
-          "title": "Ceinsys Tech Ltd board approves JV with AI Fabrik Inc for sovereign AI infrastructure - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd3Y3dEdSQ1VMVzd1YzZlWEZvNVNFOUJDUEJRUzRyVHZGSTlmWDJpX3c1aXBNNjQwaXFtZlJDMGRWZjNMSG9aaWNEX1o4VUV1bUVCY1J5R0xwanRjS2RCLUp5RG51cXVmdDI4U1l0VXFUR1ZyVFpBTERuMl93ZVQxT3BZTG4taGtMZ2YwUlpSNWtlRnlBSnlMdDJ0YVVPc0hGZTJNUG91RWxDbkszRDFPMU1mVi0yNHFIeVNZdlQ2UHVob0pIRV9OcS1iRmZXTTZ2aWVzYWk2MExneDhZMTJ1VU4tTjNqelZoZmc?oc=5",
-          "source": "scanx.trade",
-          "when": "Sat, 19 Dec 2026 03:19:19 GMT"
-        },
         {
           "title": "Ceinsys Tech Bags \u20b910.27 Crore Work Order Extension From MSRDC - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2ZGeDc5R1BSSktQUlRvTWNVWk9MbVp0V1EzWmx4Q2E5YlB3MnVBTVpLc1BSMVV0LXlnaEQycVZPaDRpTHE4bzRxRVpUeG9VWWx3aEhROFE4VThCVndCWTJKMk1wSHZHczBEQmU2ZzJNTlFhNE9jQUpPTDNvRzR0cXQ0anNkMjNvUzJkSXdfZEdGbFFTX3R1aE8wTmdHMGN2WmdZTnF2Sy1kOGJ4Znc?oc=5",
@@ -37,20 +31,26 @@
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbmhZUlBabEhVY0hvS0I0ZEdORmdjTlV1LVNsNElDZVZfMXduUFI1WVI5UHlkcjdIYXVNbm1jVnFoV2NHYkRKc25fb3o5Zm1DOXM0S3ZaMjRLWWNoeDZmcWdRdVFfT0RSZzBzb29OelNZUS1MVFRfeksySG1xajVwVS1id1IwUQ?oc=5",
           "source": "Value Research",
           "when": "Mon, 31 Aug 2026 03:31:36 GMT"
+        },
+        {
+          "title": "Ceinsys Tech Ltd receives order worth Rs. 11.91 crore - EquityBulls",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOHU4RWJDVmZxTElhcTNNTDBESk9RVEFRaEJIYzNIdVFweWhVcC1najRKYXgzZkQ2M3NjRDR4NDNFQkR6MksydGE5QTJkSzM1UFV2NU01YmMweEhVZ2loazd2Ni1UcHpPSkhNVHpBeUpDMThDZ19kV3BnMmJmdEhHbThwcS1VMV95aVgw?oc=5",
+          "source": "EquityBulls",
+          "when": "Fri, 11 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 26947.5,
-      "pnl": -42584.0,
-      "pnl_pct": -61.24,
-      "day_pnl": 110.0,
-      "day_pct": 0.41
+      "current": 27605.0,
+      "pnl": -41926.5,
+      "pnl_pct": -60.3,
+      "day_pnl": 767.5,
+      "day_pct": 2.86
     },
     {
       "name": "EPACK Durable",
       "symbol": "EPACK.NS",
       "qty": 300,
       "avg": 393.77,
-      "ltp": 136.65,
+      "ltp": 136.6,
       "prev_close": 137.6,
       "invested": 118131.0,
       "news": [
@@ -73,33 +73,33 @@
           "when": "Wed, 09 Sep 2026 07:00:00 GMT"
         }
       ],
-      "current": 40995.0,
-      "pnl": -77136.0,
-      "pnl_pct": -65.3,
-      "day_pnl": -285.0,
-      "day_pct": -0.69
+      "current": 40980.0,
+      "pnl": -77151.0,
+      "pnl_pct": -65.31,
+      "day_pnl": -300.0,
+      "day_pct": -0.73
     },
     {
       "name": "Jio Financial (lot 1)",
       "symbol": "JIOFIN.NS",
       "qty": 660,
       "avg": 295.33,
-      "ltp": 202.34,
+      "ltp": 203.1,
       "prev_close": 204.5,
       "invested": 194917.8,
       "news": [],
-      "current": 133544.4,
-      "pnl": -61373.4,
-      "pnl_pct": -31.49,
-      "day_pnl": -1425.6,
-      "day_pct": -1.06
+      "current": 134046.0,
+      "pnl": -60871.8,
+      "pnl_pct": -31.23,
+      "day_pnl": -924.0,
+      "day_pct": -0.68
     },
     {
       "name": "MosChip Technologies",
       "symbol": "MOSCHIP.NS",
       "qty": 349,
       "avg": 230.14,
-      "ltp": 157.1,
+      "ltp": 156.86,
       "prev_close": 159.23,
       "invested": 80318.86,
       "news": [
@@ -122,18 +122,18 @@
           "when": "Wed, 02 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 54827.9,
-      "pnl": -25490.96,
-      "pnl_pct": -31.74,
-      "day_pnl": -743.37,
-      "day_pct": -1.34
+      "current": 54744.14,
+      "pnl": -25574.72,
+      "pnl_pct": -31.84,
+      "day_pnl": -827.13,
+      "day_pct": -1.49
     },
     {
       "name": "Salzer Electronics",
       "symbol": "SALZERELEC.NS",
       "qty": 129,
       "avg": 967.03,
-      "ltp": 496.5,
+      "ltp": 494.4,
       "prev_close": 490.05,
       "invested": 124746.87,
       "news": [
@@ -156,18 +156,18 @@
           "when": "Mon, 10 Aug 2026 07:00:00 GMT"
         }
       ],
-      "current": 64048.5,
-      "pnl": -60698.37,
-      "pnl_pct": -48.66,
-      "day_pnl": 832.05,
-      "day_pct": 1.32
+      "current": 63777.6,
+      "pnl": -60969.27,
+      "pnl_pct": -48.87,
+      "day_pnl": 561.15,
+      "day_pct": 0.89
     },
     {
       "name": "Samrat Pharmachem",
       "symbol": "SAMRATPH.BO",
       "qty": 266,
       "avg": 369.95,
-      "ltp": 204.7,
+      "ltp": 198.45,
       "prev_close": 200.75,
       "invested": 98406.7,
       "news": [
@@ -190,32 +190,32 @@
           "when": "Mon, 03 Aug 2026 08:48:24 GMT"
         }
       ],
-      "current": 54450.2,
-      "pnl": -43956.5,
-      "pnl_pct": -44.67,
-      "day_pnl": 1050.7,
-      "day_pct": 1.97
+      "current": 52787.7,
+      "pnl": -45619.0,
+      "pnl_pct": -46.36,
+      "day_pnl": -611.8,
+      "day_pct": -1.15
     },
     {
       "name": "Veefin Solutions",
       "symbol": "VEEFIN.BO",
       "qty": 800,
       "avg": 307.1,
-      "ltp": 355.5,
+      "ltp": 349.1,
       "prev_close": 332.35,
       "invested": 245680.0,
       "news": [
+        {
+          "title": "VEEFIN Stock Price and Chart \u2014 NSE:VEEFIN - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZnFjOFhDSVhLcUF6V0ZGcWhMa2NUNjA2bUwwU1BWR2g3VVlyazBFZHBEbWQxNDUzb244YXNpaU1tbXdrbHdXcWdSaUNnVmhHcXZPTjR3NzctTlU?oc=5",
+          "source": "TradingView",
+          "when": "Wed, 11 Nov 2026 09:01:39 GMT"
+        },
         {
           "title": "Veefin Solutions Ltd Shareholding Pattern \u2013 Promoters, FIIs & DIIs - Value Research",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1FWR2FmMlNIZUFidnJNb1RsUTZFMjdFQXdkZGJKSUlrRWg2OHFrdnB0Y2lWX1gtY0VtdkNzaGtXTFE3S1JaaFBhY0RrUHVrT0RTdGlMY0VEUzZ4LUgwa2ZGcjh2ZXNteWJNNEMwSnU0NjVZdkRzckRDRlY3UWxCSW1KQkl3eGRSVEVQQg?oc=5",
           "source": "Value Research",
           "when": "Thu, 03 Sep 2026 02:08:36 GMT"
-        },
-        {
-          "title": "Veefin Solutions Inks Deal With Lloyds Bank To Launch Asset Distribution Platform - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS0ZuNW90NUJTN291Z05PTjBab3lhS2lQMmpBejJCaVd5bkx0Q1RZaU5ieDF5LXhCX09aX2NHMEZjakNrYnVpaEdxMXd0aHFNUXVTVzFSWm1KY19yak40YnFlMnNuMkdBeTlramtKdTNXMTItclQyc284MG1iWjNqMWpTSWJBc1NsRHBHWkxYcXp5TURJMFVTak5zSVh3NTFsOVJURHAtckt3YWVXX080RUJMSVVBU28yeTNMeDlkSktZOXYy?oc=5",
-          "source": "scanx.trade",
-          "when": "Thu, 17 Dec 2026 18:44:02 GMT"
         },
         {
           "title": "VEEFIN SOLUTIONS Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
@@ -224,21 +224,27 @@
           "when": "Thu, 12 Nov 2026 02:40:30 GMT"
         }
       ],
-      "current": 284400.0,
-      "pnl": 38720.0,
-      "pnl_pct": 15.76,
-      "day_pnl": 18520.0,
-      "day_pct": 6.97
+      "current": 279280.0,
+      "pnl": 33600.0,
+      "pnl_pct": 13.68,
+      "day_pnl": 13400.0,
+      "day_pct": 5.04
     },
     {
       "name": "Azad Engineering",
       "symbol": "AZAD.NS",
       "qty": 175,
       "avg": 1672.92,
-      "ltp": 2777.8,
+      "ltp": 2784.8,
       "prev_close": 2841.1,
       "invested": 292761.0,
       "news": [
+        {
+          "title": "AZAD ENGINEERING LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xNWVkdlJmSlNoTGpkVXVPVUp6enRhczlOQVJlQTNSSXI1bHJJY2dfTVVOOTBGSzhHaDlmdl9DdWNJU2oyazdlMVNWWnBTZm9RdG92VDdQV2RYU01USUNXN0FvMmxwd0U0a0FnUTNSNjY?oc=5",
+          "source": "Upstox",
+          "when": "Tue, 22 Dec 2026 02:52:19 GMT"
+        },
         {
           "title": "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating - Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQk5OeWpfVHlGRW90RzBhT0I5MkN5SER5a2w2bmdWN1IxcklpeURScm5xVnFWSk9QZEF6NFZueV9YYjU2RTdNUzk3NkF4bGJxMHpUYnhZblN6eXRBZDJnMWFTY0dIcEphdk1qMjhld1FVV3RFZDRQNllLZzhSNXY1SWZfRDJQMGRSVWxrUEZOYTNKWUZmZzEza1FZRGtGbVBZQ1BuSDg5bVVfMVdZdmZPYXMwWW81LVBlWWM0UEp1SklfUEdwZm1iWEg3SWpnWGdSblVwZdIB2gFBVV95cUxPWjc2TUlXcmhlNGNMSEZVRXkydXV4bXIzenRsZUNmMElTYnN1czI5RlhmMDNPeTJBQXk1YlRLT0RELUNGUzVKTjcwQUNSenpqM0QxaWNSWlgySnI1dF9pZVRULVdld1Z2MUZ1b3loWDlBOF92cGswVmNEMDBGT1NLZnFoM3VWRE5LLVQ5Z2FINUE2SDBlYjVKajlvWlo4MGp6T1NjN1VYMWlRRGlsSDR2YVZiWVpWQk9sWVNRWkM4ODBzeU1wX3hQdkNwdVp6MlBSb0hKSlJQRG95UQ?oc=5",
@@ -246,30 +252,24 @@
           "when": "Mon, 21 Dec 2026 05:34:15 GMT"
         },
         {
-          "title": "Azad Engineering vs MTAR Tech vs PTC Industries vs Raymond: Best defence stock to buy? Experts' views, target price - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQc2hDNzRDTWhOWnY4UXdFeGc3ZE85anU5Q0NzRlMzM1Q1VDU2TEJ5cThqX3BNcDhmWTRGXzE3aHhGQ2FpOExGakRDbXBMMTRVeFNHUllYZmY2SG5sdE5xQkV0Z3lFOS1RUllRNTJKT2RQRW5vcnFUVHYyR0prSTNYSGpTU1dtY3pKMmJhRVVOV19zWmk5M0R2ak1rWV9MVWxuQ09VTmdmQWlOdFotRjZmcVVZNlFQY3hvcURSMHF0SW9WTUxhRzBlT1FjOXdmd1V3M241MFVIZXU1WHJETUN3R1lIZXJGQVdXRE5lS1BuaUpxa0FzdVRSeGpnRUdEaUxDZHFBQmZfNE9palZFX3fSAZMCQVVfeXFMTUNTczBPVzM5ZGt5NXJrTnVUcUxQckVRSHR6RHN5MFl3NXkzUDFmZVY4MWstMUpnUmVHaHRxbUFqZG95ZHRWOTZCWE1nVlg3SWxEWHhRb1RMQms1aEVqT3Bfb3ZTUG5xY0xTR2pIcnY5aWVIRXlDZEtuSk9sTVJQSzY5N29KNl80TnZjMzdOcjFSMW13cnV5cXFMVl9YNzJtaFBsdkQxUThQdG5UbFA3QWpUbDIxZ3dWbHFkc2ZsbUVLX0xqTUwxRWc2dk85aGRyZnJSUVJ3TUtYYXk5Yjd3SDEtV0tURzl2blFuWXVNMzhuNnBFVHVOQThBZEh1TkJoMmVSMEpMelNOdnVHT1BBN05NN2s?oc=5",
-          "source": "Livemint",
-          "when": "Tue, 22 Dec 2026 09:16:03 GMT"
-        },
-        {
-          "title": "Six Stocks To Buy Today, Dec 22: Titan, BEL, Azad Engineering, And More - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFQ2ZzNEVUZ6X0Y5MDNxZHFBc0lmWDRLRlVzMXM5T3RDT0hRSmV2RVdFRUdQS2pRVXNYeEZWeDJubVhfamZ1cmVMdXFQbUhaQS11Z1pmVzJLWDdaU0dWaUUxNEJBQmIxM3BrUGdacWJPZlhXQm5reGN0STk3bDF3STIwbmpfOERxaUpVTWliLXhsd0s5R2UtWW1aSnNnQmF5MjBGeXM3cHZOMDFXc1VB0gG3AUFVX3lxTE9DcUt5aGJMTmNaOXNVQjNDYlZ2amV0U0ZEdE8xYW1QZTV6NzVhOUJZSkJyYjBpRUVnYlBGZ1FrcXpJcEF2LUJTb0Y5Tk40NkFtSGUxb1dHMTdUVVJNSGNJa3U0NzZiM3JVQ2lOOVZYdXpTM1lUYlRzRFU5SXlXX1pLNjVPUEtVZ1ZkU3Q1Y1hCZnIyT044RGMzSWZPcW1yUW9sSHVnQnBnS0pvd21yWDlMbjZyMjljYw?oc=5",
-          "source": "NDTV Profit",
-          "when": "Mon, 21 Dec 2026 23:30:06 GMT"
+          "title": "Motilal Oswal bullish on Azad Engineering; sets Rs 3,600 target, 33% upside. What's next? - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbG93eDZzbG5kWVlxSGprdXYtVWJwS3otMmNyQkF1Ym4zWGFRd0lVTU8yN2JHaERrSzRWVndNT0tiYnpBVHhsTTYxeEdEZUV5NWJaMklGYXNvTmNORjBmeXV0VmxocXBUNGs3d2xqVU9CN3gwWmt5MU5udzhJM25BNmxjS3QxQTBLTmNuWGVBcmFyZU9RYUNDZm9abXc0V2F3cGpjc1dwT3hJVzMxTm1YQlRKVGcwZFlvX3JEZ2lwTEEwVjNVWDFybG0xcm9aRDdqaUItaHl5WUpWWmRLeUVDcmNDYnBXVUtsYVNERdIB8gFBVV95cUxQaUxpNE03R3JzUEFxUkxqZ2lxXzNpcEFhYzFIMDBmNXpwaTJPSjlWc0YyR08xTXZOQU5rMEZxN214VTRPZUUtMHg4MUhiX0ZEME92M01haTFXOEdmNjkxeG9sM2NKTGdLeG5HdU5nZXJpXzRveGxPNGdweXJaOVN6QW5WS1hSLVU0S3ZENHV0VXB0Zy04OEtDUHd5UXZNdXRKLWlvYS1vSHVnejlXRGluQnVTV2VlVXdOZ3p2SVBucGtoWndQc0dUdFVYN0prTVJhZmVocENNSFFBOHl0SGhZWGE0YzljN0kzUi1XWmt4MWljUQ?oc=5",
+          "source": "The Economic Times",
+          "when": "Mon, 21 Dec 2026 05:42:55 GMT"
         }
       ],
-      "current": 486115.0,
-      "pnl": 193354.0,
-      "pnl_pct": 66.04,
-      "day_pnl": -11077.5,
-      "day_pct": -2.23
+      "current": 487340.0,
+      "pnl": 194579.0,
+      "pnl_pct": 66.46,
+      "day_pnl": -9852.5,
+      "day_pct": -1.98
     },
     {
       "name": "Unimech Aerospace",
       "symbol": "UNIMECH.NS",
       "qty": 200,
       "avg": 1295.44,
-      "ltp": 2004.9,
+      "ltp": 2001.7,
       "prev_close": 2038.4,
       "invested": 259088.0,
       "news": [
@@ -286,58 +286,39 @@
           "when": "Thu, 24 Dec 2026 00:16:33 GMT"
         },
         {
-          "title": "Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPajV4X2MtY1lQZlJhUmFkSFlqdTZIcWtQSFdkMGZtRXdYVnpmMmI3X0JxdnY0OEllcGF5bW01X2tZcHI1X0NfeldjMHBnQlNlajF3RTJ1eDVuR1RObU1QTlFBd2haZWxSUTQ2c2hTSl9BRGd5WkZNMjNsYWd1bWRIcUxvQ29kalZMelRxbGdJWVZCSXctZ2w4bmpZd3BfMFBqZm5welRsVlJjT1I0Wm1LajZ4QnJTNlV4TjgwRGl4b3lPUi1zVmlEUmhMeXRKdlo0YkpPbFhPaEJ3MnJMN1dqcnlQX0dUUDJUT2MwcEJONzBma0ZhamlDNDlDUi1XVU40YmhLaG83Q1jSAY4CQVVfeXFMTW16MEU5VF9OMDd5enM0NW16X2VjSHAzT0FWMzBaLWdvdkhvZmk1d1Z3cmJyTUFCN3EyUmlDV2YtOWhkTnl2eFoyVmtCbDNPUW1TVmx4WWRNa28yVG9jVnN4X0RSaWktemRKc0h3eG1SRmNJd0JIZU96RW13dDZCSEUtTzZQazlVSmxpSGgyb1Z2NDliNGFwU0hZLTRyTXF4TlZnajk5QUhKRnlZbEpEemtVSER5UTUtMzk0VzBVcVM5M09Ca2t0cFRxYTJIb0g5bkNsTEszYl9TSDZQSXlYYmJ2Mmc4RzduVTgyd0c2MEJsQ0I4NllGZjBXcTJPVVkwMnpyenl3V0NEN3pHbnVB?oc=5",
-          "source": "Livemint",
-          "when": "Sun, 20 Dec 2026 11:47:01 GMT"
+          "title": "Unimech Aerospace Share Price: Defence Stock Gains 144% From March Low - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW9TUDNYQ1F2aG45RUg3Ri1jcDRjUlEyNjczZzZCRFlyVmUwMUpUUmxSS3liOTdDOUk0ZzQ1bEZnXy1YQktCak11TXcxTUYxa3hLSkc0cHhYcmFINWlMSkl2YzhsQ0VYTjBEQXhLZHVPSnBJNlR0NUs3TV9yc3ZMdU1TSGtWbUlPc0NDVUwzMkl4UEt1bmVPd2ZR?oc=5",
+          "source": "Kotak Neo",
+          "when": "Mon, 21 Sep 2026 07:00:00 GMT"
         }
       ],
-      "current": 400980.0,
-      "pnl": 141892.0,
-      "pnl_pct": 54.77,
-      "day_pnl": -6700.0,
-      "day_pct": -1.64
+      "current": 400340.0,
+      "pnl": 141252.0,
+      "pnl_pct": 54.52,
+      "day_pnl": -7340.0,
+      "day_pct": -1.8
     },
     {
       "name": "Avalon Technologies",
       "symbol": "AVALON.NS",
       "qty": 153,
       "avg": 981.05,
-      "ltp": 2379.8,
+      "ltp": 2375.5,
       "prev_close": 2415.8,
       "invested": 150100.65,
-      "news": [
-        {
-          "title": "Avalon Technologies Shares Jump 5% as US Trade Deal Gives Hope - Equitypandit",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzZUVE1qNlU4MS1ZX0NzeWJEZzJlQ0w0RS12WVoxU2xXQk1WcThaZGhORVRqUXhsbjlzejM3d2U3Z0lBYUVCeHdmMHRDMElsVVZQYXNJdE5ORmFqUG9fbDh3OVN0ZWVVQVM5WEFmZkFrOTVRMGk3QnMtQk8zdU56dzF0RnZjSHJHNHI5X25DTnlFMHdsVEE?oc=5",
-          "source": "Equitypandit",
-          "when": "Tue, 22 Dec 2026 08:45:53 GMT"
-        },
-        {
-          "title": "Avalon Tech EGM set for Nov 21 to approve \u20b9425 crore warrant issue - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM09wNjk1QUR2ZGJib2M2VjQwUmVuRTl2UEtGSkZweWE5Zm9XTXBrY1RxbjNCSGpXV2F6NXUzclktOE9fWUthcXZUWnNZaVpuQU1aVERWckFrU3NPWlZSaXhUODRTamIzbVk0TER1Z25EMGU2UTdEY21mb1pLSld4MzdDVnVCaG9VZGxBQ3R5bnpFdzNoOGpiNXBVQXhWZDlyWl9kTnBlSFFscGxMc2c?oc=5",
-          "source": "scanx.trade",
-          "when": "Tue, 22 Dec 2026 08:49:07 GMT"
-        },
-        {
-          "title": "Avalon Technologies Limited (AVALON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hSm9rUHRVMU9idzhob1hTR1R4VnBkNnJGcmZNeDRoZ2Nuc2ZSZThmS2lJWEVKTUpXaFM1dUozdWhOQkQ2UDZnTzRYNVpwSGRWRElVZXdMWEw?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "when": "Tue, 22 Dec 2026 11:47:22 GMT"
-        }
-      ],
-      "current": 364109.4,
-      "pnl": 214008.75,
-      "pnl_pct": 142.58,
-      "day_pnl": -5508.0,
-      "day_pct": -1.49
+      "news": [],
+      "current": 363451.5,
+      "pnl": 213350.85,
+      "pnl_pct": 142.14,
+      "day_pnl": -6165.9,
+      "day_pct": -1.67
     },
     {
       "name": "Apollo Micro Systems",
       "symbol": "APOLLO.NS",
       "qty": 500,
       "avg": 103.38,
-      "ltp": 414.15,
+      "ltp": 413.65,
       "prev_close": 414.45,
       "invested": 51690.0,
       "news": [
@@ -360,18 +341,18 @@
           "when": "Mon, 07 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 207075.0,
-      "pnl": 155385.0,
-      "pnl_pct": 300.61,
-      "day_pnl": -150.0,
-      "day_pct": -0.07
+      "current": 206825.0,
+      "pnl": 155135.0,
+      "pnl_pct": 300.13,
+      "day_pnl": -400.0,
+      "day_pct": -0.19
     },
     {
       "name": "IDBI Bank",
       "symbol": "IDBI.NS",
       "qty": 2100,
       "avg": 70.62,
-      "ltp": 72.55,
+      "ltp": 72.58,
       "prev_close": 72.41,
       "invested": 148302.0,
       "news": [
@@ -394,11 +375,11 @@
           "when": "Tue, 24 Nov 2026 08:00:00 GMT"
         }
       ],
-      "current": 152355.0,
-      "pnl": 4053.0,
-      "pnl_pct": 2.73,
-      "day_pnl": 294.0,
-      "day_pct": 0.19
+      "current": 152418.0,
+      "pnl": 4116.0,
+      "pnl_pct": 2.78,
+      "day_pnl": 357.0,
+      "day_pct": 0.23
     },
     {
       "name": "Singer India",
@@ -439,7 +420,7 @@
       "symbol": "LOKESHMACH.NS",
       "qty": 100,
       "avg": 423.68,
-      "ltp": 360.9,
+      "ltp": 359.95,
       "prev_close": 356.4,
       "invested": 42368.0,
       "news": [
@@ -462,18 +443,18 @@
           "when": "Tue, 24 Feb 2026 22:41:13 GMT"
         }
       ],
-      "current": 36090.0,
-      "pnl": -6278.0,
-      "pnl_pct": -14.82,
-      "day_pnl": 450.0,
-      "day_pct": 1.26
+      "current": 35995.0,
+      "pnl": -6373.0,
+      "pnl_pct": -15.04,
+      "day_pnl": 355.0,
+      "day_pct": 1.0
     },
     {
       "name": "Sterlite Technologies",
       "symbol": "STLTECH.NS",
       "qty": 500,
       "avg": 71.29,
-      "ltp": 576.0,
+      "ltp": 577.2,
       "prev_close": 560.05,
       "invested": 35645.0,
       "news": [
@@ -484,30 +465,30 @@
           "when": "Fri, 11 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell? - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQU1ocjRPcm9Sc2xkUEV1eTZxSlNzTTRLQjhkX21Ibm5NeTJmS2tnQkxHYzZLbmVHaUdkTV9xdW1EZHZvRkNQQ2Z2TExoLU4yZUlab3hFUVFOR2tlS2hrejFZRlNtZ01idk5GZnV5YlVPZ1haXzJmY3IwR0RmSTkyZ0w5YUpLUnlZcGJXYThDYTF4dU5HZWp5MUxFbElhX1BIUUczWXc4c00yNFR3YndYc1ZjckVVTWNZLVc3MzFSUjBuWUJBSmgzSDg4RDlQMnlUM0Y4S2I4YWExV3M0OExJcWY0WkNUQ3J5bzhlMGlXMF9rODRBY3hCYUVZdlZLMmlnY1dZOXFaaC12NW5tcHJ0V3N2d9IBmAJBVV95cUxOLUpqWmg5RkVCaDY3ekpoOHROU3h3Q2VNeU9ZZTUySGFvTUxQRnpDVWY0MG92NzRSdWNMX1k0V1FGd19odzdJM0xNaktCMWZpM2RFbkI5T3lpZ2hoWVlCc3JmY21jSGhET0VSYzdwNWVBWHdOWUlSTlBJSi15bVJoZW9OVzU2Y3pDb0pQSno0S0RtVk1vREFWRmxkZFhyLVQzRlRqUzhGSjRLbnNwaHVHcXJsMXEwVllkMlRCeWFiTG9SSVY3LUZ2XzRjZ3BlcXVZOHphaTRDMHNzRlp2ek9ER0haalZkRmJrQVd1dXhpdDZnWVF0N0J4blhieXlCYmU3N2ZxaUcydmo2ME9vbjlhc215N2pGRy1Q?oc=5",
+          "source": "Livemint",
+          "when": "Sat, 19 Dec 2026 07:44:47 GMT"
+        },
+        {
           "title": "Motilal Oswal Mutual Fund increases stake in Sterlite Technologies to 5.72% - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORENkUGlsMXQxdWc3aWJQWGQ4dFY5QlZwU2cxX3JOSnFmTWNNNV9hZjBGR2U4UDM2RnBpcEFTZGhQeTdmdFhHNHdlQTZ4QWZDTDZXYTllMS1WelNSdm81T01IYzV3cjhreDJhczU0ZV9yWHJOVWNpVU4tam1yU0g3RjZYcEtndUo2TWN5cmlBWmtrcHhncVhfTXU0Z1pIbU5yenpFZkxzZ0JnZktKcXdjUGlHYU9wUGhNSno0eTYyX0dMZzMxWlhpMFdWSQ?oc=5",
           "source": "scanx.trade",
           "when": "Tue, 22 Dec 2026 10:51:01 GMT"
-        },
-        {
-          "title": "Multibagger stock: Sterlite Technologies shares plunge 30% in 3 months; what's behind fall and what should investors do? - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORmxpbmFuN2x4X3ExanhkLXk5ajJScUZJb0JDckVONEFUblB0UEdWUDc2ajB5MDZkZ2pTR3BUMDBEdWR4am5JdkRtZ2pVbk02Yml5OFpCNF9rRmE5QTdmVDJwRWRxU2pYSlY3TzZtYjlrb0Y0aXhheGFNdDR6LUVZcnRJWnEwZ1ZpdzN2Zl9KOWI4NUtkRk1CeVZBZTNtcGNFVDd5YWN5YjdfTEh3MlNCWUpNanp4OW1zOXd0Ym1IeDY5VjRtOXJ3SDRLU09JY256bmhyQjNPaWlBb2tkSmRydTlkU0R3aXFYOGg0VVlWb3JQMW9iMUUzNG1qOGp1RjFIZlVlMlpRZ2stWS1Zc2FxeWxMTdIBmAJBVV95cUxOSTAtTVdfSW1VakxKOVJXVm5vazhyT0pIbDBVT09ESXd4V0F3S1lycTZ1REgzN1FObkZDaGlJeUF1MlNvRGxxN0g1azVlOUg2cmdLM2JiYVpiV1huM2FZM3JESm5aV2ZUOFVjdVc1Q3RtQW41NFp6Rmt3dTZkVWJIWWllT200VWhWTi1aeU9XbW9TT1I0bVFGS2ROdXRTQVJkVnFTYkVDUEpudXhHN1hGc0daOEU0SWNQTTdIcFplcThEZEdZU1R0ZHhuYThUZzA3OWozbm8xbTR0R1hSLWJvMjNmSzVGcEtNMVlVektRS1dkV1U2VENUUG5UYk41SldJOW5WamJYcm5jNk8ycjlRc3B2WWV4SGh6?oc=5",
-          "source": "Livemint",
-          "when": "Fri, 11 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 288000.0,
-      "pnl": 252355.0,
-      "pnl_pct": 707.97,
-      "day_pnl": 7975.0,
-      "day_pct": 2.85
+      "current": 288600.0,
+      "pnl": 252955.0,
+      "pnl_pct": 709.65,
+      "day_pnl": 8575.0,
+      "day_pct": 3.06
     },
     {
       "name": "Zaggle Prepaid Ocean",
       "symbol": "ZAGGLE.NS",
       "qty": 200,
       "avg": 365.11,
-      "ltp": 162.01,
+      "ltp": 161.59,
       "prev_close": 158.36,
       "invested": 73022.0,
       "news": [
@@ -530,32 +511,32 @@
           "when": "Tue, 22 Dec 2026 05:52:02 GMT"
         }
       ],
-      "current": 32402.0,
-      "pnl": -40620.0,
-      "pnl_pct": -55.63,
-      "day_pnl": 730.0,
-      "day_pct": 2.3
+      "current": 32318.0,
+      "pnl": -40704.0,
+      "pnl_pct": -55.74,
+      "day_pnl": 646.0,
+      "day_pct": 2.04
     },
     {
       "name": "Dish TV India",
       "symbol": "DISHTV.NS",
       "qty": 4750,
       "avg": 14.45,
-      "ltp": 1.7,
+      "ltp": 1.69,
       "prev_close": 1.73,
       "invested": 68637.5,
       "news": [
-        {
-          "title": "Stocks In News Today: Dish TV, D-Mart, Hindalco, Maruti Suzuki, TCS - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE9yRU51UDg3cFFFOTI0SXZab1NVdWpUVUhJWWp3LXNTRFBlMllkeU1rbThwSjBnaGFUZ0cxWjJpSnVwTU9jemRYT2tfel9GTkRmNC13Q21LVnYxX1h4dkNxUjhoaVZPYldhRHZqTHozSGIyNzhxR0hvbVpvcDVvTEFPamtJVVFpUzNBZlVTNXFGWlRBdEQ2MmJ1WmhLNUpOSTc3cHBXTnBRQQ?oc=5",
-          "source": "NDTV Profit",
-          "when": "Wed, 23 Dec 2026 15:59:43 GMT"
-        },
         {
           "title": "Dish TV subsidiary seeks \u20b9130 crore from DCPlay in arbitration - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLW9fRFhNZVI1NmFDTU9MbGdWdmlDMWJZMDhfUWgwVWlibWxHZ0JPRWRxc0xtYlBqRWJ0RXZLMHlYTl9jblZJQ0JtVjY2aDhFbWRydUhXR2Rfd1B2TkpXRF9IbmRpX1YwZko0MjF3T2lORjlFNWVKVWQtcS1sN0lxcDdrTDhzYkxlUzRna1NBVVFRX20wbFZZTWVJd3JSRFNfQjRnd0NaUnRGdFpqazQ0TGJQZXNJSnBPRGFUcnhBX3FmYlhxZjBpMlhXYnR3U01aMTBfSzRQM3VTY2ZKV2l3?oc=5",
           "source": "scanx.trade",
           "when": "Tue, 22 Dec 2026 07:04:30 GMT"
+        },
+        {
+          "title": "Stocks In News Today: Dish TV, D-Mart, Hindalco, Maruti Suzuki, TCS - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbE9yRU51UDg3cFFFOTI0SXZab1NVdWpUVUhJWWp3LXNTRFBlMllkeU1rbThwSjBnaGFUZ0cxWjJpSnVwTU9jemRYT2tfel9GTkRmNC13Q21LVnYxX1h4dkNxUjhoaVZPYldhRHZqTHozSGIyNzhxR0hvbVpvcDVvTEFPamtJVVFpUzNBZlVTNXFGWlRBdEQ2MmJ1WmhLNUpOSTc3cHBXTnBRQQ?oc=5",
+          "source": "NDTV Profit",
+          "when": "Wed, 23 Dec 2026 15:59:43 GMT"
         },
         {
           "title": "Dish TV India Ltd. Shareholding Pattern \u2013 Promoters, FIIs & DIIs - Value Research",
@@ -564,52 +545,33 @@
           "when": "Sun, 30 Aug 2026 04:10:12 GMT"
         }
       ],
-      "current": 8075.0,
-      "pnl": -60562.5,
-      "pnl_pct": -88.24,
-      "day_pnl": -142.5,
-      "day_pct": -1.73
+      "current": 8027.5,
+      "pnl": -60610.0,
+      "pnl_pct": -88.3,
+      "day_pnl": -190.0,
+      "day_pct": -2.31
     },
     {
       "name": "Ashoka Buildcon",
       "symbol": "ASHOKA.NS",
       "qty": 945,
       "avg": 224.49,
-      "ltp": 102.87,
+      "ltp": 102.74,
       "prev_close": 101.95,
       "invested": 212143.05,
-      "news": [
-        {
-          "title": "Ashoka Buildcon Q2FY27 Results: Net loss \u20b9119 crore on impairments - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0NYbDVBRXQ0b3ktVUM0ZEVyNFE1Q3dwZGN3N2NMOFcwUnJNQVdaQjlSbUFDWXM5RngyN0p5ckVMNUNoMkljcWNwSE1wU0pYSk5xMEJ4WnpoRkszNzNWZEU5NDAxTnQtVk1JaTcyLVNsRlN5NmFBaDk4VThVQS1GWmsxdVlaTzN0TFRhWHFUYlFTVmRrWmFrQlpYMUVHdnRCVnVOcV9zV1NzdFJOenk0?oc=5",
-          "source": "scanx.trade",
-          "when": "Tue, 22 Dec 2026 08:27:55 GMT"
-        },
-        {
-          "title": "Ashoka Buildcon Ltd. Share Price Today - Ashoka Buildcon Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tN05zYVA0Z0RnN25VazVZVlhrd2t4RGlfUllISkZ2bnUyNldDZk9tYmhGTFNjNFhNS0NLOF9tbW1EaEdsZmd3ZmtkMlRJRklkQkpiY251LW5kbW5HdDFxTmRqX09pR0loNFJVZnVfTGJ5akhGVmtybVlCdnpJSUk?oc=5",
-          "source": "CNBC TV18",
-          "when": "Fri, 18 Dec 2026 10:29:00 GMT"
-        },
-        {
-          "title": "Ashoka Buildcon Falls 5% as Diriyah Cancels \u20b9846 Crore Order - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0tkMmZ2TFRXandURWk5cEhZZm1JWDF6UzdxUkhsM0dOOThsLWwxdnR3cHhJNmtqVGVlUWJqRGNBMGsxQWgyOUtiOTVKT2twVE9CYlV5NFhMcHNPWUJnTUZIRFMzeGs5Mk1TLUxkdTktYnlaZXVadXkzOEJDUmY4ZkhFM2dfNGZQSHlEOGtJMEVSZHdjWnAwR3Znc1ZsQQ?oc=5",
-          "source": "Kotak Neo",
-          "when": "Fri, 20 Nov 2026 08:00:00 GMT"
-        }
-      ],
-      "current": 97212.15,
-      "pnl": -114930.9,
-      "pnl_pct": -54.18,
-      "day_pnl": 869.4,
-      "day_pct": 0.9
+      "news": [],
+      "current": 97089.3,
+      "pnl": -115053.75,
+      "pnl_pct": -54.23,
+      "day_pnl": 746.55,
+      "day_pct": 0.77
     },
     {
       "name": "DAM Capital Advisors",
       "symbol": "DAMCAPITAL.NS",
       "qty": 1098,
       "avg": 227.606,
-      "ltp": 130.44,
+      "ltp": 130.28,
       "prev_close": 132.06,
       "invested": 249911.39,
       "news": [
@@ -620,39 +582,33 @@
           "when": "Sun, 30 Aug 2026 11:03:31 GMT"
         },
         {
-          "title": "Compare with - Equitymaster",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXJBVG9PTU1GZjh2ejFwb0tWU0ZnbE9faEZhVGdrWXFSLWVDclVtMmFrbUxfZE1sRnNjNS1tTHN6MVdFTm9oWmZQUXdIOHJuM2Z2ZlV3c0FTdmJDanZUYnZWNzdMLXFHOGdZYzVWcWFPTkJ5RjZ6Wjd0X1k2dUhhOFRhTHVhYTR6WjY3SEpmZS03dkZYalo2RGtIcFE1R3BibGhwV01XMjdmT1E1Q2FZMnpRTHhPMzRZTVNR?oc=5",
-          "source": "Equitymaster",
-          "when": "Wed, 16 Dec 2026 19:57:26 GMT"
-        },
-        {
           "title": "DAM Capital Advisors slides after Q1 PAT slips 35% YoY - Business Standard",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSG5WRDdCOXo0c0pxVEJRUUZmZmdib3I3cTB2TWFiSldZRktvYnk3TG9SaUU4VUlfU3hYalRXVHA3bVFGeTk0dHNzN0kta3lzMExkVFNKTGdoeTZERlFHTXVDclpLbmhjdjlXWjg1dDZIQUhwMFIxRHFDS0dKSHBuaVlJcDRKaklEWndPR0VxWDNjX0VkYnlNTmJxbEhZVDIwbmZSZnpXUFBkVTNNQ3g2T3VYRTY5RDg3Wlg1VGVMTDZZWkNhZk44eFItbzBUUjFX0gHWAUFVX3lxTE5lSEh5Z2szYnBpcFkyWndwbGxQeS1iQzJ2UDBNZzBFcnZzZk9DY3U2ckJOWTJjd2doYkJWc21fRi1NaTlqUTAyUV9JaUhjc3J1Q2VvYVh6cGotQjM5MWRINV94RzVfRlNFXzV5NmpSUURTVS11Q2laZzhhOUhYbVFjMnVtSnljMGdOc29COHpQR1BNT012UEt4a2dHOXdJaWdiaTdjRnNzVXdPcURnbE8wbHNMaUhIT0IwODdHNVRVYlI0TGxmeFo0MFVrYzRxZnYxd0U0UHc?oc=5",
           "source": "Business Standard",
           "when": "Wed, 12 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "DAM Capital Share Price Rises Over 12% As Q3 Profit More Than Doubles - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0g2c09ldWtfTHlVVW90Ry12R040ZFpGd0J5YzJ2SEdhZmFMZmdRalZZVUtzd1gwbHBlVURiMHlKckNraUZkTUpxei1WbF9xLUU5N2dHaS1nTm9pQXNfX3hKVHo5WGZTa1UxY05WamxsTURuMURiY3dVUzJOVnRGRVRsQzJNZzFxWmxRelFoQnZlWVVRQXc1OVZMQ0pxRERiRWFQWnBfSmZSYTk3UzRhM9IBuAFBVV95cUxOZlZrTlRGTzJTNEgyYmhFSGpZWHo5Sk8zdkdVVWNUVVp6dkt1RlQzbURENXkyZFBTY09BQ0U3d2ctM3NRd3Jxd1dWQnhRbVZVZEpkUXZkS3lZTEtSMXRpUVZKVi1ZckpWVFh3ZS1kRUc3VnBmU3NEZ1NOb1lrSWVDWlozVVJrV18zSjdZWkV4bmxvUG1lMWRVNkVNVmNRRTd2X29PcDU0Y2o2UjlJWGQ4akJ4Y2RZTndr?oc=5",
+          "source": "NDTV Profit",
+          "when": "Wed, 23 Sep 2026 09:52:51 GMT"
         }
       ],
-      "current": 143223.12,
-      "pnl": -106688.27,
-      "pnl_pct": -42.69,
-      "day_pnl": -1778.76,
-      "day_pct": -1.23
+      "current": 143047.44,
+      "pnl": -106863.95,
+      "pnl_pct": -42.76,
+      "day_pnl": -1954.44,
+      "day_pct": -1.35
     },
     {
       "name": "PG Electroplast",
       "symbol": "PGEL.NS",
       "qty": 160,
       "avg": 744.0,
-      "ltp": 539.45,
+      "ltp": 539.3,
       "prev_close": 544.95,
       "invested": 119040.0,
       "news": [
-        {
-          "title": "PG Electroplast Limited (PGEL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0QnphVkxQckFqamJYam1LQlRLMVR2UW8tME1NeUxRUGZyWXdYYWNYMHA1ODAwRWI3ZG1HOXlXWjZ6dTlPS1FjajNtbzBiRDJGSUtIUG9R?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "when": "Fri, 18 Dec 2026 10:09:20 GMT"
-        },
         {
           "title": "PG Electroplast targets 8% EBITDA margin for FY27, plans compressor mass production - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUJQREExM0ZJRmFvWUZyMTRXZW5NUGZhVVYxVkRGdFBZaWZVVGQ4Z0VPUlJwaUY1eHJ4Uzl1Slg3aHJOZnlOZUwxRUlIOVBvb0xkQ0lsazJ2dEMwM0ZvcUJYWjBtQU43MmI2QnVqZjRibzh2SmdSQ1R5b3JoOTkyc1c5WnlyNjlBblhjcm9Jc3F0RVBPaHQ3YW1ybUU0RTVBb1BWbG5GZ0tpVVQxNU9wX2l4TE9OWGM?oc=5",
@@ -664,20 +620,26 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalgydzluaDI4dVBNZXh1LU4yRWlKNGNxYXJXeFNRb2JzOGFxelRnRmZhM3RLOXJqek5wZ0lrUG1TUTlUbWVYZTRMQ2tHUTNhOVJkbjUyRU1nbWdKcC1NQXQ3ZFRnY1QwaDY5TTRZNDNvTjE4U2x0MVVMZjFELURLSnJkWmFMcFBfNUJSRlppM3FEYThKc005RWV5MGxrZjE0UTBtUDQzejB6T0NLUUxiQUpCWkhlcURUU0J3bg?oc=5",
           "source": "Kotak Neo",
           "when": "Thu, 19 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Dixon, Amber, PGEL, Nifty Consumer Durables index eye breakout: Systematix - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNY3ExRzVVQS1oTjcxU3UzOGNFNmw2OGJHN19UcEZHVHh1YnpTUjVsUzZGTTl5ckptMXYyZHlRU0xPbUJ4RHBLSWJzUTF2bEZYbnU0SWx0T18xN1pZODZ3MFc1eHdZeXpuR08xYTNNSlNGbHM5UFZGVnQyVnlBV0F4UjNnTlVEVEhRRDhCQ0FPQ3JqUEVsbUNBS0ozSHJQNDZubFdYdjVyYzdWTHRRNEZrRTZLVDljQ21iZWRTazNobWI0YkdtWFgtV01adkxGQXhTNF96b3lhZGRjaXBLbHpQZC1n0gHnAUFVX3lxTFBMQ3VpNFlRV0JvSUg3ZzVoQ3dJTVhUeWY1dU9vdFRGWENUVDhlMWU5djJNUFc2M3ZfYzRkUjAxUGJ0dlpOWUxtc3dta2sxb3gzaENMVlpfYVY3VFlpVXBUZmx2cFdjb3lxQklNb2xfQm02N1RpY1RPWFFfdi1KaEhQN0JxcEZqOTNGS0ZWQjh5bmdMc3NDVV9IRDl1dUM0ejgtS1k2Tl94SWszSzlTZTVYcmdBdU1uNnpqT0FsZkwwa3lSZXJnMWhuclJ3TnlHalp5VC0wN0d2aThJUnkxMkJhNkQwVTBKOA?oc=5",
+          "source": "Business Standard",
+          "when": "Wed, 09 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 86312.0,
-      "pnl": -32728.0,
-      "pnl_pct": -27.49,
-      "day_pnl": -880.0,
-      "day_pct": -1.01
+      "current": 86288.0,
+      "pnl": -32752.0,
+      "pnl_pct": -27.51,
+      "day_pnl": -904.0,
+      "day_pct": -1.04
     },
     {
       "name": "Nila Spaces",
       "symbol": "NILASPACES.NS",
       "qty": 2320,
       "avg": 8.38,
-      "ltp": 7.6,
+      "ltp": 7.62,
       "prev_close": 7.72,
       "invested": 19441.6,
       "news": [
@@ -694,24 +656,24 @@
           "when": "Tue, 22 Sep 2026 06:58:36 GMT"
         },
         {
-          "title": "Here's Why We Think Nila Spaces (NSE:NILASPACES) Is Well Worth Watching - Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZmVaQTFxX01sM1UySVFlRnU3ZXJxa2p1UWxTWHZHRl81UjF2aGZPOUNrU3VBMlJ1eWV2eHNIQURFR2M4R0F6RUhwR2lwNHU5b21KY1hkTDFfaUZmbGxJcHZCR2dZMWxuOXoyRks2NEp0akNUaGJnQ05TeDVuOGxZN0RtWlBPYkw0XzhMZjRpX25oa1hhT2FqRjA0NnN1dTNaT2ZYX2dfM1NlZ3BRNE9fX0RTdGM5WWZKWFBTT1dicUNITkp4eE54NzNmWl91OGh2LTFfdTM2LV9EZnNlMHljMGJRd2x6bkhESFA5cktkWkwtZ01qSmpsSHh1alkxcEnSAYQCQVVfeXFMT3EtUHhBUkRrRndJUHR1bmlvUjQzaW5uZk5aUnljTko2V1k5UmxHYUtFTnJOWXZlWFgxODlqWkVDZUM4QTF4NjJhdmRzajhCOXpqSnZpZG5ycjVaQkU5eVNMekE1aUxmanQ3YmhaWHlfOXNHOUxFUWl3QWdvWVZLdFRiSU1XUDRHdXA0NVozMUhXSzRjWUtiNEI3dE1JWTFOX3dzcmlia1FEUm4zVFBMSGFfalFreFBMVUFoLThZeVlQeEhwX2lMZ2tqZ1FJSHFJakxldUpheWNlenhLUS1VOF9vUlBVWFNPaXp1VTJIbEZqX0ZUMjNKd01FQlo3NW5YQThnOGg?oc=5",
-          "source": "Simply Wall St",
-          "when": "Sat, 26 Sep 2026 07:00:00 GMT"
+          "title": "NILASPACES Stock Price and Chart \u2014 NSE:NILASPACES - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dHFiMzgwMm8zVkhFNjBRT1hDdHo1ZDdNU19nUFFoWm5rVWhxbTc3QV9xRzlBOHdvd1dnYWMtSFpKaFVQVG9xbkhXY1Jna1JhQWhOYnVNQ1FMbklpVkNENw?oc=5",
+          "source": "TradingView",
+          "when": "Thu, 07 May 2026 07:00:00 GMT"
         }
       ],
-      "current": 17632.0,
-      "pnl": -1809.6,
-      "pnl_pct": -9.31,
-      "day_pnl": -278.4,
-      "day_pct": -1.55
+      "current": 17678.4,
+      "pnl": -1763.2,
+      "pnl_pct": -9.07,
+      "day_pnl": -232.0,
+      "day_pct": -1.3
     },
     {
       "name": "Himadri Speciality Chem",
       "symbol": "HSCL.NS",
       "qty": 200,
       "avg": 495.42,
-      "ltp": 551.65,
+      "ltp": 551.35,
       "prev_close": 552.15,
       "invested": 99084.0,
       "news": [
@@ -734,32 +696,32 @@
           "when": "Wed, 01 Jul 2026 07:00:00 GMT"
         }
       ],
-      "current": 110330.0,
-      "pnl": 11246.0,
-      "pnl_pct": 11.35,
-      "day_pnl": -100.0,
-      "day_pct": -0.09
+      "current": 110270.0,
+      "pnl": 11186.0,
+      "pnl_pct": 11.29,
+      "day_pnl": -160.0,
+      "day_pct": -0.14
     },
     {
       "name": "Bajaj Healthcare",
       "symbol": "BAJAJHCARE.NS",
       "qty": 100,
       "avg": 690.52,
-      "ltp": 470.8,
+      "ltp": 470.35,
       "prev_close": 474.4,
       "invested": 69052.0,
       "news": [
-        {
-          "title": "Small-cap stock Bajaj Healthcare share price soars 13% after ace investor Vijay Kedia picks 3% stake; up 30% in 1 week - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbmlEUDc3b1lYMlhtTkwtRzYxZUdoa3hJdXZ3em5WckJlbXFyTkNxV3B6b2tLNnRMOGJSaHU3M1A0bFBpWXU4djY2WC0yRnhtWEdUYVRVbThqZDBzRXVBaVNYZW5kdk9mMUs3aW12d1lGSWlOdl94S1lCLWJJZ2FIUUtOSG1OVnh3NHJYam1Gb1dKTUlMNFBuN0Fxc2lxdjNCRWEtcElvTXIzY3hhRHBIdkNOMS1mOUMyTVZaS2EwOWJRTkJNd0w1VzN3T0FfOEFjMkt4NTZjTXZ3cGlIdDNGd3VrckxCLU80N01XdG1aOVZ5M2NYVWlaNHhJek1jaFp0c0RmcVVCcU04ZURLWUFSbtIBlgJBVV95cUxNYXpXY0NfTlNTNURxRG1wbFd3amtwUVZWVVl4YVl0V0dmM25sNGE0bjdkSy1yS3lTbVZYd1RvOWRQYnYwczZoU1FYTkdXOEZrcU1JUWppR1AzbW94M1phZkZYeS1XTHc4eWpnMElMTWNZS0ZkQ0xONE9sX3laWk5mVFJhdTZQQUp6d0VYYVZONnBRTk9WeUJqcHJiMm9CTXFjZVRjTFhIQ0wxdE1Yd2xsNlRTcDY3ZnJhbFlVZm9uOVVzQlI4X2JydlpWRTB5RTRpWm5ndGpJOG12SGVxNHZPTk5oWERNXzc3SHZPaDJlN01pVVVHLW9zdjQ2b3JqazNwVGVZaFhyQ1RCVVlBdHh1b2FWRmNXUQ?oc=5",
-          "source": "Livemint",
-          "when": "Wed, 16 Dec 2026 08:00:00 GMT"
-        },
         {
           "title": "Q2 FY27 Results: Bajaj Healthcare Profit Rises 26.9% as India Cements Reports Higher EBITDA and Profit Before Exceptional Items - Kotak Neo",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSnp0MU1nUE1DTlUzajJyTGlQb2ZTS3V1V2JOZXVZSXpob0NZYld1TmR4U2U4cldEUkhlZWE1TG04TndZajQ0M3U0ZE5BYVlVbVN6Z09sT0lhTnNFbnI0SHR3TUxMUnRyVllyeGszWnZhYmlNaS1EX25SR1p1TkRsRzJqTzM3a0lBXzF2Tw?oc=5",
           "source": "Kotak Neo",
           "when": "Sat, 17 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Small-cap stock Bajaj Healthcare share price soars 13% after ace investor Vijay Kedia picks 3% stake; up 30% in 1 week - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbmlEUDc3b1lYMlhtTkwtRzYxZUdoa3hJdXZ3em5WckJlbXFyTkNxV3B6b2tLNnRMOGJSaHU3M1A0bFBpWXU4djY2WC0yRnhtWEdUYVRVbThqZDBzRXVBaVNYZW5kdk9mMUs3aW12d1lGSWlOdl94S1lCLWJJZ2FIUUtOSG1OVnh3NHJYam1Gb1dKTUlMNFBuN0Fxc2lxdjNCRWEtcElvTXIzY3hhRHBIdkNOMS1mOUMyTVZaS2EwOWJRTkJNd0w1VzN3T0FfOEFjMkt4NTZjTXZ3cGlIdDNGd3VrckxCLU80N01XdG1aOVZ5M2NYVWlaNHhJek1jaFp0c0RmcVVCcU04ZURLWUFSbtIBlgJBVV95cUxNYXpXY0NfTlNTNURxRG1wbFd3amtwUVZWVVl4YVl0V0dmM25sNGE0bjdkSy1yS3lTbVZYd1RvOWRQYnYwczZoU1FYTkdXOEZrcU1JUWppR1AzbW94M1phZkZYeS1XTHc4eWpnMElMTWNZS0ZkQ0xONE9sX3laWk5mVFJhdTZQQUp6d0VYYVZONnBRTk9WeUJqcHJiMm9CTXFjZVRjTFhIQ0wxdE1Yd2xsNlRTcDY3ZnJhbFlVZm9uOVVzQlI4X2JydlpWRTB5RTRpWm5ndGpJOG12SGVxNHZPTk5oWERNXzc3SHZPaDJlN01pVVVHLW9zdjQ2b3JqazNwVGVZaFhyQ1RCVVlBdHh1b2FWRmNXUQ?oc=5",
+          "source": "Livemint",
+          "when": "Wed, 16 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Ace investor Vijay Kedia picks 3% stake in Bajaj Healthcare; stock rockets 11% - The Economic Times",
@@ -768,60 +730,41 @@
           "when": "Wed, 16 Dec 2026 05:43:26 GMT"
         }
       ],
-      "current": 47080.0,
-      "pnl": -21972.0,
-      "pnl_pct": -31.82,
-      "day_pnl": -360.0,
-      "day_pct": -0.76
+      "current": 47035.0,
+      "pnl": -22017.0,
+      "pnl_pct": -31.88,
+      "day_pnl": -405.0,
+      "day_pct": -0.85
     },
     {
       "name": "Shree Renuka Sugars",
       "symbol": "RENUKA.NS",
       "qty": 1500,
       "avg": 54.15,
-      "ltp": 18.34,
+      "ltp": 18.33,
       "prev_close": 18.32,
       "invested": 81225.0,
-      "news": [
-        {
-          "title": "Shree Renuka Sugars Share Price - Upstox",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1idVdJUmxjR1R3RGN0QU5qMTZEdGFvbmc2MHEwYjRLZHN4NEVKS2tOZVNUWF82OFJzMUswbGtpVkw1OEdMdXFZSGZvczBXOHlNS2E0a0ZRb3BXVEVTUW83czU5OE41WVdYVFU5bEtWRQ?oc=5",
-          "source": "Upstox",
-          "when": "Tue, 22 Dec 2026 07:10:57 GMT"
-        },
-        {
-          "title": "Shree Renuka Sugars reports ransomware attack, initiates measures to address cyber incident - ETLegalWorld",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDFSdUc1SVlaWDhhd19MRkpXVUdLNktoSnVtaHRxNjFOOU01U0dXWEhhX2dLTUFydGJPM2s0Z1gxSGMwakdra0NIWVpKNDJTcFFRNU9aZUU4QVM1STNueXFoNllKN0xEV1N6M25SZVV0a0h6NVNtRVM2UlUzNzBEOHM0NzE2aDhFNGpHa0F3Nk1qeVg3T0R0c09uaUhNbXNSR1pTOVpwSnFkek5lSkk2VTdSWDdNSTYybTJ3c3psVXBIYnVDNGFaeVZYS0E1MERqeFRmYldJd0JpZFNJLTBpWFdEa3BwS2hWcHZUelN4R1ZLQ3hienVGeFpWd9IBgAJBVV95cUxNNmNVN0F5UVlOM1NJZWFoNlh5dk9qd21uOGMxY3l0bW01ZE43eGJVNXZuNTdPSHdCX1VtX3FkQnZ4N0pnMU1MTG9wY0dfRGRDUjV6X0pJLUNGVFNGQWRuZ3hzS3ZlYV9hR1lsWHhHQUs3Y1JjZjI1THlScmVGa0ZsNmtiMUtDSmRrTnBXQWJCdkNNeWluX0RITF9OWTFadmxhT0tMbWkyUmhUMUd4TEV3ZUdsTXVvS1ZmUVh3Vkh1RUVBTV9OYzZWdWE0ZGxxWG1CaG1Wc09tUmk0MG5JVzJHekRYcEFhWG16TU9TTm0xd2ZBQjl3RTRKZXBYUXZHOEI4?oc=5",
-          "source": "ETLegalWorld",
-          "when": "Tue, 22 Dec 2026 03:59:11 GMT"
-        },
-        {
-          "title": "Shree Renuka Sugars Limited (RENUKA.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BeldkWmRsN1IxR0d6Z1JSajBOVnJBOVpJZ0NlWEdLVXJVTDhnV3cwQk5EMGF5TFFCMXdkWDBNMUx4RTEzSFdvWnN3QkR1ME0zNFVrX3U3aG0?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "when": "Fri, 18 Dec 2026 10:24:55 GMT"
-        }
-      ],
-      "current": 27510.0,
-      "pnl": -53715.0,
-      "pnl_pct": -66.13,
-      "day_pnl": 30.0,
-      "day_pct": 0.11
+      "news": [],
+      "current": 27495.0,
+      "pnl": -53730.0,
+      "pnl_pct": -66.15,
+      "day_pnl": 15.0,
+      "day_pct": 0.05
     },
     {
       "name": "KFin Technologies",
       "symbol": "KFINTECH.NS",
       "qty": 70,
       "avg": 655.89,
-      "ltp": 965.5,
+      "ltp": 964.35,
       "prev_close": 993.0,
       "invested": 45912.3,
       "news": [
         {
-          "title": "KFin Technologies Corporate Actions: Latest Updates & Details - Kotak Neo",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVkxTYncySUc1d1lvOTA3bjZqaTRUZVFKSi1RdzJ0Mk9tNUs2dlVic1ZoNm0xd05XamxMS0RnQ05rdlhGN2ZjdDlJaFhsbmJwQ2l0dHJicDhETXhuel9WR0xnU2lfVkxKRFk0a1o1Ykc2ckQ2RTdLZWl6X0k5T1lqUFZjT1RiX0k?oc=5",
+          "title": "KFin Technologies Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDFqem00d0JIU2tSWmt1RWhva3N0MTdtLWF4eUhLcTZPWldfbzc4N3g1SDFYc1JBaHNtYnJqakFxUzlHekJHdlh2eFpabWJBSGkxMjVXUG5rb091bkU3X2pTUlU2LUFfYlMwS1NmemVSczB5THpWczVxVVZCU25rbA?oc=5",
           "source": "Kotak Neo",
-          "when": "Tue, 22 Dec 2026 12:18:35 GMT"
+          "when": "Wed, 23 Dec 2026 03:44:56 GMT"
         },
         {
           "title": "KFIN Technologies Ltd. Share Price Today - KFIN Technologies Ltd. Stock Price Live NSE/BSE - CNBC TV18",
@@ -836,18 +779,18 @@
           "when": "Mon, 14 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 67585.0,
-      "pnl": 21672.7,
-      "pnl_pct": 47.2,
-      "day_pnl": -1925.0,
-      "day_pct": -2.77
+      "current": 67504.5,
+      "pnl": 21592.2,
+      "pnl_pct": 47.03,
+      "day_pnl": -2005.5,
+      "day_pct": -2.89
     },
     {
       "name": "Salasar Techno Engg",
       "symbol": "SALASAR.NS",
       "qty": 1014,
       "avg": 22.75,
-      "ltp": 4.4,
+      "ltp": 4.37,
       "prev_close": 4.42,
       "invested": 23068.5,
       "news": [
@@ -864,26 +807,26 @@
           "when": "Wed, 24 Jan 2018 08:00:00 GMT"
         }
       ],
-      "current": 4461.6,
-      "pnl": -18606.9,
-      "pnl_pct": -80.66,
-      "day_pnl": -20.28,
-      "day_pct": -0.45
+      "current": 4431.18,
+      "pnl": -18637.32,
+      "pnl_pct": -80.79,
+      "day_pnl": -50.7,
+      "day_pct": -1.13
     },
     {
       "name": "Orient Green Power",
       "symbol": "GREENPOWER.NS",
       "qty": 1000,
       "avg": 23.0,
-      "ltp": 7.84,
+      "ltp": 7.83,
       "prev_close": 7.94,
       "invested": 23000.0,
       "news": [
         {
-          "title": "Orient Green Power shareholders approve FY26 financials, leadership - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWWtOd1RhX2g3c3dYZVUyR2NkT01kdl9sLUZGZjNkZHFKclB1My0xY2V1QTAzSlBEdFpGNW10X0JMemZvQmJmbllmOVFjdWhNYWlJblpvQlZydVB3X3JGYlFXTVZiTm5PZ0pUMUFOTTlVTnp2OFlKNmVoZzRSbFNlUjlWSU9KNmZpMEpQMkR3NTVMa0M5RC1DQTdzXzJKWDZ5bE5qVVc4azRSNnNSeHhVOWRn?oc=5",
+          "title": "Orient Green Power Q2FY27 results: Net profit up 1% YoY to \u20b981.57 crore - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcUk2SkYzUy1iTF9aQ0lsNlZ3dXdQZDZJeVJ2eFFPTENKNTVodk5GUnotY2x5bWNrdTZQME55Tm81bU1yZ2M1STJ6aHlnRDN1a0w1aVgyaUFHQW4yOTduMl8zdnBmVDdPYXBPMnhmUE9sUmFXVnlZY1RGWmUzOUpvU19GbUxoOTJoSzEyU2E0UHl5QTRPcGh3bXdONk4taENrMV8xRVRhTDVKRERyM0oyaVBrdlRfMU4xeWxNN3NSN21Cdjg?oc=5",
           "source": "scanx.trade",
-          "when": "Tue, 22 Dec 2026 08:58:32 GMT"
+          "when": "Thu, 24 Dec 2026 00:10:08 GMT"
         },
         {
           "title": "Orient Green Power Company Ltd. Shareholding Pattern \u2013 Promoters, FIIs & DIIs - Value Research",
@@ -898,66 +841,66 @@
           "when": "Thu, 12 Nov 2026 08:00:00 GMT"
         }
       ],
-      "current": 7840.0,
-      "pnl": -15160.0,
-      "pnl_pct": -65.91,
-      "day_pnl": -100.0,
-      "day_pct": -1.26
+      "current": 7830.0,
+      "pnl": -15170.0,
+      "pnl_pct": -65.96,
+      "day_pnl": -110.0,
+      "day_pct": -1.39
     },
     {
       "name": "Rail Vikas Nigam",
       "symbol": "RVNL.NS",
       "qty": 175,
       "avg": 505.11,
-      "ltp": 184.22,
+      "ltp": 183.5,
       "prev_close": 184.08,
       "invested": 88394.25,
       "news": [
+        {
+          "title": "Rail Vikas Nigam declares \u20b91 interim dividend for FY27; record date Dec 31 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakdKUjRZeWJJenZaZTdBTzJzcHh4YUZMUnQ5S3ZKc3R0YTJhOXI4YVVFSThBMEJ5RU1VajBtcllpeHhKaE82RHBPYlRObkp5NEJmWXV2dUdRY1loOHpkSU85OEpWcmxDdmUwZXNRTVBrU0VGZ0pzZTdxU0pXMzJHZS10U1N5R1dPYmNyRzFwVWxrekxvX1cyOWlkWTY0UVprdEtfTkQ2cHBmQ002ay10Y1ItVzIxMjFYS0pEaWVmWkZxWTA?oc=5",
+          "source": "scanx.trade",
+          "when": "Thu, 24 Dec 2026 10:01:51 GMT"
+        },
+        {
+          "title": "RVNL dividend: PSU stock declares Re 1 interim payout, fixes December 31 record date - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbGIyN0ROenhuejhfYjhCQlJLZjluelVzNmpycllIYnVxc1daUnkzT1hzMHNZbzRnMXd5VlN5N1Zla2hmSTNKQzd5QTJXMy1aQ21vNEhvTlZBS2FkTWxIbTlHeGp1eUUwZHhhWENBTGdpaXlhdlRUYlZNWHRic2RJMXBsSnItdlp5TENkZVRfcGVodzAzYWdpZUhvU1VROVdCWHhwUFY2cGFHUHpwSVJDLTV3cElJejUwbmw2TWxzZXBXelR6TlIwSjhyM192Zjg4TDRaZlNTbzF3WE5ockRhVVhObVhuY0RCVFNySNIB8gFBVV95cUxOaXJjanA1RDFIdjk2VHU0Y2FtVHdJZ1hCcktDeXZ3Qlh3U3JZRGk3OWxYbWR6T3pfRm80eWw4c205a2RRb3RndWFPZVM5UTVKSWlqT3ZRN3NBUmRudGxqQTRGUkpjOGVwWjA5TG5wZlBweml1eXdSZDRMR0JtZ3BxWHFuQ2J0bEROYTNJbWFENVh6bTZIMTN5MmZzcGw4NHg0MXhBWHZaUWxEdDRfMzhUSTVFci1QS0E3QmR0TGpMSmNGTDViaks0OGdfMjRyVUthVHlSUEJ2M1FFSGRzY2xSaUhPMmRjN3lWc0dzcnBQVHR1Zw?oc=5",
+          "source": "The Economic Times",
+          "when": "Thu, 24 Dec 2026 10:50:46 GMT"
+        },
         {
           "title": "RVNL dividend 2026: Railway PSU board meeting today to announce amount, fix record date - Livemint",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUW4ycHBuSXM3bk9SVFg3SmR6ckRIS3FMT29COGhZeTZIaGFuTFBOTWZqZDM1eVZtQWxuRUg4ZWx5eWR4bnpJZ3g5TFdWc0pHdEMyY1dULXlTTDExOGVwUVNlcy00QkxrMTRxQVVubTIxVDBvcXFQX1NqYThCcVFDcGthTUR2MjZ5MDBoNC1oMVZ2YlZGcUVZX0M4bVA2aVRtd0dnaHl5ZVVJRkpFNEZxT25HS3lKS0YtNkVVVDdLeEMzNm42akZRQUxkRjQyZXl3Q1JrNS1aWEJhcDZ1WTh6WDU0b29ySUZZLVRJ0gHwAUFVX3lxTFBac3JMTG4zTm5LbWRxaUZGS1o5cF92bnMwY1VaZzJLWWllN2lhZjB5RE0ydjRPX2oweGdiWGlnejkwV21oaF85cmpqdTJhYWFDbUNrYUo1dklla0Ytck1QQU5GaVRoalE3R2NUdVVjaUU1MEZieFg3MVczMjZnelFFQThfaWktbE16Q2RxbkxhMk9yV0hCYURINkJ3TE9NWnlOazJ5dEhnbEpKZ05iZVhpekNUOUUzNkhIclRqNHVsNnhDZGE4LWtkR1BOamdRbF9GSDNmYWMybEpiNlR0X3JHcEo1bnZ4a3FhVzdWZDZhdA?oc=5",
           "source": "Livemint",
           "when": "Thu, 24 Dec 2026 02:49:32 GMT"
-        },
-        {
-          "title": "Rail Vikas Nigam Q1FY27 net profit rises 19% to \u20b9159.52 crore - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2cxWmo5WWs1VlZCTEJob2p3WFl4b052QXhJZGwtNHBzOGVUNFF5MHNVSFNBc2J2dWlNaWNOUXpJTzdjT1ZrRTRxOTh4NFdTcGtMTmNMYlNJMmIzMEpSemNJZHljbkxwQVI0V050X2U5OENBOXhlQUFlN3A0bWtYQ1RhQjJpbEwyNmYxbVRsOHliclltVGxDcmpPMHpoTlpSN3ROamZnMzlEU2FFbklYWS1IeHJ2d1hJbzRnZ09DTWVxcFdiclRJ?oc=5",
-          "source": "scanx.trade",
-          "when": "Tue, 22 Dec 2026 06:59:29 GMT"
-        },
-        {
-          "title": "Rail Vikas Nigam Shares Fall 3%; Completes Tunnel Breakthrough - Equitypandit",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSW9xX2VLYWJrazVtNkRlVjBSaDdVa1FYLVAxXzdjVGNtOUJ5V0xWRGR1TEdUNi1iTDkwc2FJR0theDBtV3RJenRvUGFhU0pnRkhSZUpjcExhRUk0Sm11Vy1yQVBITVJ4a05TcmlSblhidllVempTU0RzeEltRDdlT0YzRzQtdG9wV0VGdHliSkFXM0d6?oc=5",
-          "source": "Equitypandit",
-          "when": "Wed, 02 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 32238.5,
-      "pnl": -56155.75,
-      "pnl_pct": -63.53,
-      "day_pnl": 24.5,
-      "day_pct": 0.08
+      "current": 32112.5,
+      "pnl": -56281.75,
+      "pnl_pct": -63.67,
+      "day_pnl": -101.5,
+      "day_pct": -0.32
     },
     {
       "name": "Gateway Distriparks",
       "symbol": "GATEWAY.NS",
       "qty": 218,
       "avg": 113.9,
-      "ltp": 52.46,
+      "ltp": 52.42,
       "prev_close": 52.84,
       "invested": 24830.2,
       "news": [
+        {
+          "title": "Gateway Distriparks profit falls 17.6% in Q1FY27 on tax regime shift - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWxrdU51SDcyMFpxU1FoX0FQQ2xFQnZZY0gySUVoSXYwZVhuUlJQTGJUelRjUHpfanFnbzc3NVIwbGJtSFN4YXRlbzFvNVhmVW1ZZnhGUUJQblM0YTR0aDY0Mk4wRDhTN3NpOUhXRFpya1Ffd1UtaVFDYWdWSGwzcG92ajhRam12NEpSbHhnQmtGV1FzbUJYY3pSdU9jendsT2UzUEwzZUU2bHBKaHBfOXIxX0Nyd1Q0UFVSeTNoN2Yyd0lERWtFTw?oc=5",
+          "source": "scanx.trade",
+          "when": "Thu, 24 Dec 2026 00:54:02 GMT"
+        },
         {
           "title": "Gateway Distriparks Dividend 2026: \u20b91.25, Record Date 11 Aug - INDmoney",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50QnZSNU04V1ZnbkRHY2F2dnpKMFgtMEk2NXdIMVdoUmNLZkxXb3VOOVZ4bS1DcFdTZWZkZEZxb04zRlRBZVRvdWlmQ1NwVm45aXlITmZKNEF3czJqNUF3Zzlsdkh6OE5PREo1Q3Y2bU04M2tEbkhheVU0WFlfUQ?oc=5",
           "source": "INDmoney",
           "when": "Fri, 18 Dec 2026 10:31:19 GMT"
-        },
-        {
-          "title": "Gateway Distriparks profit falls 17.6% in Q1FY27 on tax regime shift - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWxrdU51SDcyMFpxU1FoX0FQQ2xFQnZZY0gySUVoSXYwZVhuUlJQTGJUelRjUHpfanFnbzc3NVIwbGJtSFN4YXRlbzFvNVhmVW1ZZnhGUUJQblM0YTR0aDY0Mk4wRDhTN3NpOUhXRFpya1Ffd1UtaVFDYWdWSGwzcG92ajhRam12NEpSbHhnQmtGV1FzbUJYY3pSdU9jendsT2UzUEwzZUU2bHBKaHBfOXIxX0Nyd1Q0UFVSeTNoN2Yyd0lERWtFTw?oc=5",
-          "source": "scanx.trade",
-          "when": "Tue, 22 Dec 2026 11:09:07 GMT"
         },
         {
           "title": "Compare with GATEWAY DISTRIPARKS - Equitymaster",
@@ -966,18 +909,18 @@
           "when": "Sun, 20 Dec 2026 22:51:31 GMT"
         }
       ],
-      "current": 11436.28,
-      "pnl": -13393.92,
-      "pnl_pct": -53.94,
-      "day_pnl": -82.84,
-      "day_pct": -0.72
+      "current": 11427.56,
+      "pnl": -13402.64,
+      "pnl_pct": -53.98,
+      "day_pnl": -91.56,
+      "day_pct": -0.79
     },
     {
       "name": "Lancer Container Lines",
       "symbol": "LANCER.NS",
       "qty": 830,
       "avg": 60.21,
-      "ltp": 10.2,
+      "ltp": 10.18,
       "prev_close": 10.4,
       "invested": 49974.3,
       "news": [
@@ -1000,18 +943,18 @@
           "when": "Mon, 14 Dec 2026 10:06:00 GMT"
         }
       ],
-      "current": 8466.0,
-      "pnl": -41508.3,
-      "pnl_pct": -83.06,
-      "day_pnl": -166.0,
-      "day_pct": -1.92
+      "current": 8449.4,
+      "pnl": -41524.9,
+      "pnl_pct": -83.09,
+      "day_pnl": -182.6,
+      "day_pct": -2.12
     },
     {
       "name": "HUDCO",
       "symbol": "HUDCO.NS",
       "qty": 269,
       "avg": 292.49,
-      "ltp": 146.65,
+      "ltp": 146.54,
       "prev_close": 146.97,
       "invested": 78679.81,
       "news": [
@@ -1034,18 +977,18 @@
           "when": "Tue, 22 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 39448.85,
-      "pnl": -39230.96,
-      "pnl_pct": -49.86,
-      "day_pnl": -86.08,
-      "day_pct": -0.22
+      "current": 39419.26,
+      "pnl": -39260.55,
+      "pnl_pct": -49.9,
+      "day_pnl": -115.67,
+      "day_pct": -0.29
     },
     {
       "name": "PNC Infratech",
       "symbol": "PNCINFRA.NS",
       "qty": 380,
       "avg": 386.9,
-      "ltp": 117.41,
+      "ltp": 117.36,
       "prev_close": 118.53,
       "invested": 147022.0,
       "news": [
@@ -1068,33 +1011,33 @@
           "when": "Tue, 11 Aug 2026 07:00:00 GMT"
         }
       ],
-      "current": 44615.8,
-      "pnl": -102406.2,
-      "pnl_pct": -69.65,
-      "day_pnl": -425.6,
-      "day_pct": -0.94
+      "current": 44596.8,
+      "pnl": -102425.2,
+      "pnl_pct": -69.67,
+      "day_pnl": -444.6,
+      "day_pct": -0.99
     },
     {
       "name": "Jio Financial (lot 2)",
       "symbol": "JIOFIN.NS",
       "qty": 645,
       "avg": 263.25,
-      "ltp": 202.31,
+      "ltp": 203.1,
       "prev_close": 204.5,
       "invested": 169796.25,
       "news": [],
-      "current": 130489.95,
-      "pnl": -39306.3,
-      "pnl_pct": -23.15,
-      "day_pnl": -1412.55,
-      "day_pct": -1.07
+      "current": 130999.5,
+      "pnl": -38796.75,
+      "pnl_pct": -22.85,
+      "day_pnl": -903.0,
+      "day_pct": -0.68
     },
     {
       "name": "Himatsingka Seide",
       "symbol": "HIMATSEIDE.NS",
       "qty": 660,
       "avg": 176.77,
-      "ltp": 62.55,
+      "ltp": 62.65,
       "prev_close": 64.85,
       "invested": 116668.2,
       "news": [
@@ -1117,18 +1060,18 @@
           "when": "Mon, 31 Aug 2026 03:38:28 GMT"
         }
       ],
-      "current": 41283.0,
-      "pnl": -75385.2,
-      "pnl_pct": -64.62,
-      "day_pnl": -1518.0,
-      "day_pct": -3.55
+      "current": 41349.0,
+      "pnl": -75319.2,
+      "pnl_pct": -64.56,
+      "day_pnl": -1452.0,
+      "day_pct": -3.39
     },
     {
       "name": "IREDA",
       "symbol": "IREDA.NS",
       "qty": 580,
       "avg": 191.95,
-      "ltp": 114.91,
+      "ltp": 115.05,
       "prev_close": 116.74,
       "invested": 111331.0,
       "news": [
@@ -1151,18 +1094,18 @@
           "when": "Wed, 23 Dec 2026 04:49:46 GMT"
         }
       ],
-      "current": 66647.8,
-      "pnl": -44683.2,
-      "pnl_pct": -40.14,
-      "day_pnl": -1061.4,
-      "day_pct": -1.57
+      "current": 66729.0,
+      "pnl": -44602.0,
+      "pnl_pct": -40.06,
+      "day_pnl": -980.2,
+      "day_pct": -1.45
     },
     {
       "name": "IDFC First Bank",
       "symbol": "IDFCFIRSTB.NS",
       "qty": 1650,
       "avg": 71.73,
-      "ltp": 79.46,
+      "ltp": 80.13,
       "prev_close": 81.0,
       "invested": 118354.5,
       "news": [
@@ -1179,24 +1122,24 @@
           "when": "Thu, 24 Dec 2026 00:28:32 GMT"
         },
         {
-          "title": "Google Trends: From IDFC First Bank to PNB, 4 banking stocks lead search in the past month - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFMzSUJNYmdrNmtKTlBfXzBLRlJmUUxKaVpHbmdGekdxc3ZjbjBKUDVZNW0zNTRKVHctRkdxMmVTVGhtOFp1Y0g4QjFYclJ2anJ3QmFxT0NNaHRsZGlVcV9GbnFUTGlMR2k5clVoeF8tSjFHMHU1Mkg5cWFVN3B0UjdmRmpEUm15cEllLURVaHBRdDhYOHNHYjduSTNmV1JDZmZjSk1TUXI5T0dDS2hXVUd5b2hhV2JRZW9taFhHdWoxZ3o1VDJnbGU4R1dNdjdLMU130gHaAUFVX3lxTE03V1Ita1dKTTBxZG85dlVYOU1aM1VDS3VEQ2hQUUdTZU10MVFTenprRDFLTlZXM2d1Q09aS3FjZTFmbFpuZGNXSlJsVFdULUpUcmpyWjJ4eXNqcExDemVDaW1haTVnU1NNRm1tSkhnQjE4MDlIWWloeVFBSngxdWo3RktDRkFqOU1PTmFYQ1d0NDlFdXhsbERuem04UXFSNmlHVGhBYW5iQ2VvWnVRelE1emJqWU9IVXA4UnY2X1RHSXlCUEIyemdSa1p1MlRpX3AwUUUteXFNOE53?oc=5",
-          "source": "The Financial Express",
-          "when": "Wed, 23 Dec 2026 14:26:16 GMT"
+          "title": "IDFC First Bank shares oscillate around preferential issue price; what's next for banking stock? Experts' views, target - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQU2dZU21jZzYwQ3AtM05NTlU3MHF2TE1OM3BxQUNINFdjaHY1X3RuQzJSWmdwZTRlSnJwMzlpXzhYN05ZNmpXT3BHcTd4VXlENkNrZzhEV20zTnkyNWl1X2gtWGJDZ0ZmT3l4a0pWZnlnTWZPSFJJckJHMS03UW5jMUdtTFRPX1YtYXFMSDRfLWxNN0dyVDR5SUhEeEZoY0kwdUZVVHdVNjAtd2VNSXFKSFluZ2x2VGUzQ0hZcm9UTmkyc0JjVXoxdTh4Q2p3VVhaaEpwM1Z5SjNtRW1xRHU1d1NJMS1RdVdJa1FKZUhJX1RBLU56VkN5V1ZLQXNvWWpsYVFrbTc5OWhGaWRUSlItNEtB0gGXAkFVX3lxTE8yb3lfNG1lSFl5RDRranN2ZkNZSjFxYXNCZFpLdnBTRUZ0MGZFNmVDWl9SdUVyR1VIclFpanp6S25aQ3NWTWFCZkYxVmRFcHdFanhIZTNqNldBdEJ4YTlHTmk1ZktNWXBTeG1vSUdicnVqU3Z6c0Y1Q2Ntd1FiNGg5bFlOZC1pSXpsSHF5dTEzU0lJb2NEdXVsRElMenhmaEQzalpVeXFmUHRyZmhQT2F2NjZuZEo4cHhCZkJyZVA5N3BLMjkzNHlPQkhQczlBTFlPMzdoSlh5bWl5ekxRcjlsX3BTSkVrWlQxb2dicHJFN0RXbW9xWm1YODlxazl2dkVIQ0tkZFpObVVrQ084aGs5YUJuWTNJZw?oc=5",
+          "source": "Livemint",
+          "when": "Tue, 08 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 131109.0,
-      "pnl": 12754.5,
-      "pnl_pct": 10.78,
-      "day_pnl": -2541.0,
-      "day_pct": -1.9
+      "current": 132214.5,
+      "pnl": 13860.0,
+      "pnl_pct": 11.71,
+      "day_pnl": -1435.5,
+      "day_pct": -1.07
     },
     {
       "name": "Vishnu Prakash R Punglia",
       "symbol": "VPRPL.NS",
       "qty": 1360,
       "avg": 201.54,
-      "ltp": 22.27,
+      "ltp": 22.35,
       "prev_close": 22.14,
       "invested": 274094.4,
       "news": [
@@ -1219,18 +1162,18 @@
           "when": "Sat, 19 Dec 2026 16:23:34 GMT"
         }
       ],
-      "current": 30287.2,
-      "pnl": -243807.2,
-      "pnl_pct": -88.95,
-      "day_pnl": 176.8,
-      "day_pct": 0.59
+      "current": 30396.0,
+      "pnl": -243698.4,
+      "pnl_pct": -88.91,
+      "day_pnl": 285.6,
+      "day_pct": 0.95
     },
     {
       "name": "Techno Electric & Engg",
       "symbol": "TECHNOE.NS",
       "qty": 121,
       "avg": 1296.4,
-      "ltp": 926.0,
+      "ltp": 926.65,
       "prev_close": 948.0,
       "invested": 156864.4,
       "news": [
@@ -1253,18 +1196,18 @@
           "when": "Mon, 10 Jun 2024 07:00:00 GMT"
         }
       ],
-      "current": 112046.0,
-      "pnl": -44818.4,
-      "pnl_pct": -28.57,
-      "day_pnl": -2662.0,
-      "day_pct": -2.32
+      "current": 112124.65,
+      "pnl": -44739.75,
+      "pnl_pct": -28.52,
+      "day_pnl": -2583.35,
+      "day_pct": -2.25
     },
     {
       "name": "Ganesh Ecosphere",
       "symbol": "GANECOS.NS",
       "qty": 50,
       "avg": 1557.12,
-      "ltp": 827.15,
+      "ltp": 830.9,
       "prev_close": 823.8,
       "invested": 77856.0,
       "news": [
@@ -1287,18 +1230,18 @@
           "when": "Fri, 22 May 2026 07:00:00 GMT"
         }
       ],
-      "current": 41357.5,
-      "pnl": -36498.5,
-      "pnl_pct": -46.88,
-      "day_pnl": 167.5,
-      "day_pct": 0.41
+      "current": 41545.0,
+      "pnl": -36311.0,
+      "pnl_pct": -46.64,
+      "day_pnl": 355.0,
+      "day_pct": 0.86
     },
     {
       "name": "Shakti Pumps India",
       "symbol": "SHAKTIPUMP.NS",
       "qty": 180,
       "avg": 767.67,
-      "ltp": 344.3,
+      "ltp": 345.45,
       "prev_close": 354.45,
       "invested": 138180.6,
       "news": [
@@ -1309,30 +1252,30 @@
           "when": "Wed, 02 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "Stocks Radar: BPCL, HPCL, ITC, Shakti Pumps, Garden Reach Shipbuilders - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDZHZmVRTENHT1JtMkJLSi1CUXVUaFNFVHNhTVU1WXU1T2ZVeGZmcGpHUk5rS2NjTUtBS001eV93QU5lLS1xOVZaT3pjLVpkekMzeUlCRDVZbVIwem9wZk1CdUlWSnVIbTJZOE1EY3NWOTk1S3dNM19OQlpkcDhHMkZMV0F3QUV2aG1sOVZaQ0ZjaGhTcFMyRXhtWDRZZFN5ZHRTbVNTZDlNR0RQSnc?oc=5",
+          "source": "NDTV Profit",
+          "when": "Tue, 22 Dec 2026 12:10:48 GMT"
+        },
+        {
           "title": "Why Shakti Pumps India Share Price is Rising - Equitymaster",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMmVranFCNndCMjczYUZQam82QUx5d0FVODdhUm9KSUNicFJnX0J0R1pZV0NwWFZ6TGY5a2pQaUR3ZlAyck9pSFN2Wm45Y3d2TDJjOWpTdi1MOVdpQ25ob3RpdU8wRUZuaXgyTUxfa3NaVGxmZkRLN2RTbm1ZdnhmSTh3ZzhYTnd5bjZXWHZTVWQxUHBLMWctam1Jc1N5dGJIbXdIWjFPZkpRZWp2bFR6RlJrcjQ?oc=5",
           "source": "Equitymaster",
           "when": "Thu, 03 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Why Shakti Pumps shares are rising 11% today amid Sensex, Nifty rally? Buy for more returns? Target, upside, rationale - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNWpxYm9RR2pCdXJWdnlleTI0M2xEVFQ1bHhwaXdORTFlaGRvSnZnWGlhVnp6UG9DLVY2NkZlZWxhZG5Edm5FTWlvUE8wNW5WSXpoVG5oNnB3RkdnU2RZYm5iVWM2Zk5VZ3VITWVzenZtVzh6cDB5M21QdkVEaExraHN4bl9fWWNXZ1lBYklVc2Y0ZjBQbWNvbUcxVU1yUVo2ME1DVnJsSmZkWjFpZVo5amVMTm15Mm1vOTNaTjBJLTlLenlhQXFHX0E0d3hvNjA0Z2JwaXNkcjlPV1R5RlBlc2xQcFJUQllTLTR5c2dEOFozVGFVSHQtYzN4ZmJMMWNuQW5KLTU3dFEzNDRfT0tV0gGUAkFVX3lxTE84SXBQV29JQWVOTlc3eWxZeTZiR2M1c2VXNjM0QjJ6Zm5UYzY0N3FpNDBjay04NHl3Uk1yZUdVQ01JZ3dhdUJjbmk2Rm1PTi1wOFhUbUJpRWxpc1JtY1BOZkc3Z0VfUG81c2RERDVOVk1EWVNCWjU2eFZfeFZjRFlFa1ZoYzFGN3RSc2U4QjktLTZHMWlrUEhKMzJqU0hxMVhrdF9XUlBJTUxjaHc1d0t0X0JRcmxNY29YQUhlTlNuakFHd3FROGFRQ05ReW1lbUNXNmNKeUpvcWhzbFFqUHQ0aDB6eEQ2TjF4MlJxQ0lDZUotRFhaZEYxWWdaVTdweGVFSzh4aG5GRzNlLWhxYjBBbjZ1Vg?oc=5",
-          "source": "Livemint",
-          "when": "Wed, 11 Nov 2026 08:00:00 GMT"
         }
       ],
-      "current": 61974.0,
-      "pnl": -76206.6,
-      "pnl_pct": -55.15,
-      "day_pnl": -1827.0,
-      "day_pct": -2.86
+      "current": 62181.0,
+      "pnl": -75999.6,
+      "pnl_pct": -55.0,
+      "day_pnl": -1620.0,
+      "day_pct": -2.54
     },
     {
       "name": "Astra Microwave Products",
       "symbol": "ASTRAMICRO.NS",
       "qty": 111,
       "avg": 869.93,
-      "ltp": 1894.6,
+      "ltp": 1892.5,
       "prev_close": 1802.6,
       "invested": 96562.23,
       "news": [
@@ -1343,10 +1286,10 @@
           "when": "Tue, 22 Dec 2026 10:59:30 GMT"
         },
         {
-          "title": "Stock Radar: Astra Microwave Products poised for a breakout; recommend staggered buying on dips: Hemang Go - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNakYxQlRjcHRxTU51OEQwczBxVTZ1b016TjRkUm1DelVoLUJQbzRHQmxDcVRERngzRGhuSlYySndVODhvOFFpY09WNjM1VDl1MERBM1haNXd6MW5reWQxaGdPa2tfekFFZ1ZUQjludi1sejc5LUF6bnhKZ3lkRTdXWjN6Z1Zva0hvYzhWLXhXbnVtdGx5Zy1ZVDdHbUVBcmc0bFh5M2N3LWRBaU82WWpGUk5fVTRFVmR3MU81UnZFQk80eFFWSUxJbHBLZEZpWlppcXN1VklpQ05XN1Z0TDhYS0h5aHBfNGVnRE42Q3JzaTJVb2hsdXhrdDR6RmFVQmFhdGg3TTBQSEd1QdIBjwJBVV95cUxPTUxUaUdqbVRWbFFtX3hfUXJwUHByU0kxWW54OHZaTEpPT2JWeTVLVDJoM2FyOWRsM3ppRk1nRE5zUGZHQ3hJZzI2YjdZOTdEM0FQX1ZWVGF4ZEh4blE5cjItY0s3T1BXLVZrZUZDVFV3SnEwUHdfQ084eXkwcmdFTVVGN2FtTGRZTDRUeVpsa2w2eHZmSDk5b1pwMEdrRmtwS1BaOWFhb1Rrc251RXd1eWZOc1B1d1JPWHRFT1BtRVdEeElPSHNrMHJRQ3c5WTlwTlZlb2R6bVVwaGpGQUNHVGZSc1N1U3Y0UEdKaGIzcnR3NWh2THd4V0U0NkE4Z3ZLTXMzS0VZVjdTNmE3TnY4?oc=5",
+          "title": "RK Damani's brother Gopikishan gets Rs 50 crore worth of shares in Astra Microwave - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdnNJRFVNMjdHWVc1VGhLZDAwRl9XQzZod1FmSFBZOWU4dkZ5Rm1iSm5wZkUxQmM5VnNwWG1JOXI1cm1ZSEVHM1JNQWVZbmxlTWxjMkN1QndLUnZJOF9LM3liOG45VklGdS1HdjB3T1NsRlFCT0M3dXdleGhGekNZT094R3hqU3RFSFRuOWdrX0h3OEtxMm5UNUpuY19oZXhoVHZpSGhRWUJtbnoyNXd0OTJBMGlHdGV2ZHI5eDFOczQ4amhZNGdGa2xGVGt5VFhOTEZBa2hFUWdTeDU0VTdZUDZaOTgzWjhncVNN0gHwAUFVX3lxTFB5cWpuRTBTRVlYSlJBNUdWeW93MXY0bFU3UEZCRnhUSWc2NnZxNlFadHkxbjJicXZfOVhsQ3JvbnlHVllEV3hQY1l1QjFFV1pXZVJ0RWhkdktoOXV6Z1B2Y2N3M1kzYXU0SU1xRTJ3SW1ZSzQ4QmhWYkdOMEpkN2JpMUR5a2pVVm1RNmNCaUxMUWdBaERObXdIR3lmanpreXFmT3picmF1Rm9UUW9zV1pLdDA5QjhUaEJpVTJ3UE9yZmF5eDE5M1ItM2NlUHhsY2NNUnA3c2xxN2c2a3dLZVBYRWNSWWR4VXo4VFg4WUx6Uw?oc=5",
           "source": "The Economic Times",
-          "when": "Tue, 15 Dec 2026 23:30:00 GMT"
+          "when": "Thu, 10 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Astra Microwave Products (NSEI:ASTRAMICRO) Stock Forecast & Analyst Predictions - Simply Wall St",
@@ -1355,18 +1298,18 @@
           "when": "Mon, 14 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 210300.6,
-      "pnl": 113738.37,
-      "pnl_pct": 117.79,
-      "day_pnl": 10212.0,
-      "day_pct": 5.1
+      "current": 210067.5,
+      "pnl": 113505.27,
+      "pnl_pct": 117.55,
+      "day_pnl": 9978.9,
+      "day_pct": 4.99
     },
     {
       "name": "Reliance Industries",
       "symbol": "RELIANCE.NS",
       "qty": 110,
       "avg": 1313.21,
-      "ltp": 1227.3,
+      "ltp": 1228.8,
       "prev_close": 1235.0,
       "invested": 144453.1,
       "news": [
@@ -1389,18 +1332,18 @@
           "when": "Tue, 08 Dec 2026 08:00:00 GMT"
         }
       ],
-      "current": 135003.0,
-      "pnl": -9450.1,
-      "pnl_pct": -6.54,
-      "day_pnl": -847.0,
-      "day_pct": -0.62
+      "current": 135168.0,
+      "pnl": -9285.1,
+      "pnl_pct": -6.43,
+      "day_pnl": -682.0,
+      "day_pct": -0.5
     },
     {
       "name": "Welspun Corp",
       "symbol": "WELCORP.NS",
       "qty": 60,
       "avg": 545.45,
-      "ltp": 2287.9,
+      "ltp": 2286.8,
       "prev_close": 2317.5,
       "invested": 32727.0,
       "news": [
@@ -1411,30 +1354,30 @@
           "when": "Tue, 22 Dec 2026 05:50:30 GMT"
         },
         {
+          "title": "Welspun Corp Share Price and Fundamentals After 2.36% Drop - Univest",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pYXotMWlSc2VoTXYzQU5USlpnN0VQcnVOZXctR2xwRDlBWEFQMlIwdGJvUHdma2xuSUVGZkZDaG5qNTUxelBTY2N0TzN4eU1VZnR3VjVCbDJoY0xxdncxVWl2SkFhLWtQNHpCMG1tajVVRVJnOWs2Zw?oc=5",
+          "source": "Univest",
+          "when": "Thu, 24 Dec 2026 09:57:09 GMT"
+        },
+        {
           "title": "Welspun Living, Welspun Corp shares fall up to 5% after cybersecurity incident - Business Today",
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWpPMnk4am1wTUJoSTZYamUwUmNyWHZRbEowaUVYaUxCLWttRmJuNWR6ejNoWlVJMlp6NFRtYzFITk14THVyZllwVTQ0bEEwTkkxdFYtaVIwcTZQd0tqNWtpY01mb3pBVjd5ckZzYk9YdnJTVW1YLVFlcXRCckxrSHdmZE56TEU2ampFR0ZUYmtsaWN0WFpaX2lLZkF0cHNGWkxxUG9jbmFxNHJrUGFQaHFPY255T0t6SmZfdFA3RUFWMTlHRTdBY3l5UmE3REFWSHRtZ205blNMNHQ00gHiAUFVX3lxTE9YY0c1aDZFek9aN3lvc3FMTXplelFVVUhnNk1wZU1PWGxCX2xJMkNfTWlWU0JHM2RwTnZiRG9aSWpaaWFiOF90OVpaNTBkTlFSVi0zZVY5dU5WZm9sdnJnWXJwQVJXam0wZ3QzNUZPZFBFSHZxRWZtaHpYYm9wNEN3a0ViNmtfQi0tVS11MGR6ZTdiMkY3bjJVeEo5ZEhWZ081NVBCdlVhelBCZF9yb09rcWVOcGtqb2FWU3NJWFY2RkhURDBTbDZ2MFF2Q3IwcGx0OXJQTlZQdmZFRVdQdDNrUHc?oc=5",
           "source": "Business Today",
           "when": "Tue, 22 Dec 2026 10:37:37 GMT"
-        },
-        {
-          "title": "Another cyberattack! Welspun Corp, other group companies fall up to 3% after firm reports attack on subsid - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLTdDNTdoZFcyVGxVOHlob0dzc1lMdVNJNDRkVXhaaEN0bnFVRkN0amgwTWNhVXJPMzlPTGZES3RXOTlmSV9xWTFSVWpXdzBlZ3djaHhQQlNXek5HSXVLLWJ3aG1mS3NqQ0RaZTM0Q1paVlAtbU44WFdmZERTeUhaZjZXaVFSWHM1TXdUQV9faWk4RGRlZGMzM1hlV0REVk8wS3B3R2RDY2RvcVpMeGJ1WkZmVVpZVlBMMkw4a1dHc1JsbUtwcG91ZTFScjcwQkxiaG9xOHlySENKRlVPUm8wYWY1VGJ3TGYzY1htYmdvdFh1TDRUTlR2dEZlWVhvbmxxQzRjcHlvdDBYbHPSAZACQVVfeXFMUFdaa0V4Mms2VEdYWC1xNUV1QVpUeTFWd00wZmFQa3BGSm5TMDdFSmk1MEdCOHVOQTJnSXRPWU1tY0U5THZBUzl3ZVV2OUVEbEtDbkdmYlkxeUg1QzE3YjdIWXZicWVuNnNTc1NKSllucnptaG1KNXpMNndRekR1eU9xVlJ5ZDlSSVNIZ09uUW8zMUxwLWI3TE5fZHJEUE0waGVHdC1KMk8xMVlqZGdzeTNDMUxvMm1JNzNON0gxOUZ5akFSTzBIVFpHcjlqYnh1YlRQZUJ0cmxDLW13R3pHTU01QzRxcjV1OHdsYVM3MFQ2UkVZVjFhczJ1SjZjTW54S3ZMUERXR2ZZRm9PdGlYdng?oc=5",
-          "source": "The Economic Times",
-          "when": "Tue, 22 Dec 2026 03:22:10 GMT"
         }
       ],
-      "current": 137274.0,
-      "pnl": 104547.0,
-      "pnl_pct": 319.45,
-      "day_pnl": -1776.0,
-      "day_pct": -1.28
+      "current": 137208.0,
+      "pnl": 104481.0,
+      "pnl_pct": 319.25,
+      "day_pnl": -1842.0,
+      "day_pct": -1.32
     },
     {
       "name": "IFCI",
       "symbol": "IFCI.NS",
       "qty": 2640,
       "avg": 82.41,
-      "ltp": 50.0,
+      "ltp": 50.02,
       "prev_close": 50.48,
       "invested": 217562.4,
       "news": [
@@ -1451,17 +1394,17 @@
           "when": "Mon, 12 Oct 2026 07:00:00 GMT"
         },
         {
-          "title": "IFCI Receives NCLT Order on SFIO Petition Related to Investigation Report - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVpxclJpbVRuS3ROMHEwMVVBTUFQb3diRnVXOW1sVGpzbjNZRlN3LTBDSThSVWJucDRteVltSmFEMDNsbk4xYk52SHFJOTljSENsY3lGMF9pZEV2YzdmckRDZFNtbFYwZ21fY0U2ZGVPSlU5ZFhEMW9EWm1PZlJfeDVXUXgtNUYxYzVtVmJzNE9jd21ueEVGODJCSi1peV9sdmV3S2NUbkQ5Y0NWZzE1SXFiQmlTU3NKMHVSVzNjZVM3LXpHeWNmSGlEUmdtdENh?oc=5",
-          "source": "scanx.trade",
-          "when": "Sun, 20 Dec 2026 11:38:42 GMT"
+          "title": "Delhi High Court dismisses PIL over IFCI's NSE share sale, imposes Rs 5 lakh cost - ETLegalWorld",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRzdMbnE2SmI5NmxHOFQzZ2F6ZmZmdmx6S0o5dWNUVDhXMGM0dGltaUtrcWlxRmtQVF9JZWpGODVTMXdFSDU5aEh2cGplN0FKcVFaZ1h0XzZUYkZTeXpMTEtaRW5rNTdrTzhvTk9TSi0yYWRQSS01aFNnRFlVbzNHTTA4VXEyWVE2MXhTcGxEcDRVbW56ZUdmcWVCX0NrbzNRNGpqTTZ1Q0xaaUZRbGlORW83dk1fY1Q0YUU2aUdheXRURjFfSDV4aG4xS1RKdzdpMTY4a3EwcW5hZEF5d0Jfd3ln0gHnAUFVX3lxTFBrMENDaVZERWZfYVRUSGd2VXFPOWxkT1laSC1YcWo4NGN6eC1WOVZFZzNYWmR1QnNiR1BkUFB3d3VTTXVLUmRIWGRZUWdWbFljQVJUSTRSV1d0cXFJbzZjQnRPOWpWc3RsZXl3N25Id01Ra2lEa1F2eGNLSWJBUnNVRmQ1TDVEMzBQZEItV3lIWVVBMkIxOEJQdHducXRLR21GTElLcmlXQWxuQ1VoaWhLYkRhdjdxMU1qem1oUWhPSV9CaENEMWFUTkdaVkctVTRxMThucEhPVm93dzhVbklQZGJfMGZBTQ?oc=5",
+          "source": "ETLegalWorld",
+          "when": "Thu, 27 Aug 2026 07:00:00 GMT"
         }
       ],
-      "current": 132000.0,
-      "pnl": -85562.4,
-      "pnl_pct": -39.33,
-      "day_pnl": -1267.2,
-      "day_pct": -0.95
+      "current": 132052.8,
+      "pnl": -85509.6,
+      "pnl_pct": -39.3,
+      "day_pnl": -1214.4,
+      "day_pct": -0.91
     },
     {
       "name": "SITI Networks",
@@ -1502,10 +1445,16 @@
       "symbol": "FRONTCORP.BO",
       "qty": 20,
       "avg": 46.83,
-      "ltp": 28.03,
+      "ltp": 29.86,
       "prev_close": 28.6,
       "invested": 936.6,
       "news": [
+        {
+          "title": "Compare with - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGZOS0NER0xQalRSTzctNi1RRnRxVm4wUkJEZ0hVYk92SDlQYTU5SzNIbVQ4SDJUb1lIT0VNOWpmdXFOVDdueTUzLVZtaWFRRDN4dnVTLXNWdURIS0NqVjRTanZLWG41SG04bm9mcG15S3VfZ2tKYXd4YWJILUE4QlI3c1dlZW1iTkIxcUJvVzFDTDVLOHpvbTUwSzd0MWJZSFlLd1RIUWNnOUJxbGp5bg?oc=5",
+          "source": "Equitymaster",
+          "when": "Thu, 24 Dec 2026 12:05:25 GMT"
+        },
         {
           "title": "Frontline Corporation promoter group sells 11 equity shares in Dec 2026 - scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3M2TDZPeTZCNGRXRVZSdzVaX2lycHp5c0ZHQUsxUm8yOUQ2NU9LbEoyaUVadk1zLW5DMTVucThCT2Q5RzdqRTl1SVAxVHgwcFROX1ZDd3RxYWhoQksxX09SblNLRG1ITzJubURHSk9aOTJ4NmdTVldxbnBWNTZBUGtMcWRNNTZHVUFWWEEyd3hJSkZMV043SEVPZ0RmYUJ2VXVIa3JTNmdvWnhGNGlrWUVfN2Vjd1dfQ1pEdllKUWFHak0?oc=5",
@@ -1517,19 +1466,13 @@
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLU5qRzZHNmxlNk1sWmVRekNNdWhkdENySkxpdWhKV3lpR3BpRlhBR0R2YVFOcVhlaUVxX05tdnNxM3g3alVWd0stRVhrOFQwOXhweVYxVzg2eGdTUzktU1FYa0tTbEhvRVdqdHpCTU1xcWhVQ2k1Q0EyNkVWZ2c0VWR5elRUTmE3elEtdDVYOFFGQkdwWXVHMDFvaHVITWxoellHM2FPR3U1STRB?oc=5",
           "source": "Equitymaster",
           "when": "Sun, 20 Dec 2026 10:28:50 GMT"
-        },
-        {
-          "title": "Frontline Corporation closes trading window from July 01, 2026 - scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWJadmtPeU1yYUMyRXVTb24xdzRSSXR3N3ZybnBXM0FMcVZMNmlwNTZySnJVdW94cUR5dzUyeHgweXVBMC1xalB5UEw5Y1BlbWt3NVBSSzJxNmpLQ2oxUnhzaUxLVFBKdm5pWG42aEhjbnBZRDVIem82bk9vU1AzODljakQ2cF9QODdkTXlqR2tiekU5NHFITF8tZkc1Z01pbXVRVFp2RjBNa2FRRkZBc3VqSVR5YWxYRmc?oc=5",
-          "source": "scanx.trade",
-          "when": "Sat, 20 Jun 2026 07:00:00 GMT"
         }
       ],
-      "current": 560.6,
-      "pnl": -376.0,
-      "pnl_pct": -40.15,
-      "day_pnl": -11.4,
-      "day_pct": -1.99
+      "current": 597.2,
+      "pnl": -339.4,
+      "pnl_pct": -36.24,
+      "day_pnl": 25.2,
+      "day_pct": 4.41
     }
   ]
 }
